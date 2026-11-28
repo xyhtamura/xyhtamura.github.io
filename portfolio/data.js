@@ -282,9 +282,9 @@ const slides = [
       year: "2025→",
       tags: ["intermedia suite"],
       media: [
-        { type: "image", src: "../img/works/of-another-shore.jpg", label: "hypertext constellation" },
+        { type: "image", src: "../img/works/of-another-shore.jpg", label: "Moon, window, and scattered links on the pink sky map" },
         { type: "video-loop", src: "../card/EDI.mp4", label: "suite video fragment" },
-        { type: "image", src: "../card/threefloor.jpeg", label: "hypertext constellation" }
+        { type: "image", src: "../card/threefloor.jpeg", label: "Handwritten verse over a pastel stairway in three floor home" }
       ],
       blurb: "An intermedia suite linking electronic literature, experimental pop, videopoetry, web art, performance scores, and simulations through a decentralized hypertext. Its shore is the present: a boundary where personal, ancestral, geological, virtual, remembered, and speculative times remain adjacent but inaccessible to one another. Individual works use that structure to test how identity and inheritance are assembled across incompatible media and temporal scales.",
       links: [
@@ -1074,8 +1074,7 @@ links: [
       title: "Sgueltch",
       year: "2025",
       tags: ["Software Suite", "Aesthetic Philosophy", "Tool Design"],
-      blurb: "A software suite built on the observation that digital errors inherit the geometry of the systems that fail. Its tools replace raster rows, codec blocks, and fixed glyph metrics with blobs, Voronoi territories, filaments, wet fields, or independent vectors, so corruption can seep, spread, and decay.",
-      media: [{ type: "placeholder", label: "Sgueltch Visuals" }]
+      blurb: "A software suite built on the observation that digital errors inherit the geometry of the systems that fail. Its tools replace raster rows, codec blocks, and fixed glyph metrics with blobs, Voronoi territories, filaments, wet fields, or independent vectors, so corruption can seep, spread, and decay."
     },
     pieces: [
       {
