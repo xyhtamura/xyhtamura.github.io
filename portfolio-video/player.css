@@ -256,6 +256,13 @@ a:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
   background: hsl(268 30% 11%);
 }
 
+.player video::cue {
+  color: hsl(42 94% 91%);
+  background-color: hsl(273 36% 11% / .94);
+  font-family: "Averia Sans Libre", system-ui, sans-serif;
+  font-weight: 700;
+}
+
 .player-status {
   aspect-ratio: 16 / 9;
   place-items: center;

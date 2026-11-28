@@ -1,5 +1,6 @@
 export const works = {
   fashionHour: { label: "Fashion Hour Omnipresence", href: "https://xyhtamura.github.io/#fashion-hour-omnipresence" },
+  fiveWays: { label: "Five Ways Through", href: "https://xyhtamura.github.io/five-ways-through/" },
   weizenbaum: { label: "LLMs and the Patterns", href: "https://denkwerkstatt.berlin/ANNA-STRASSER/ORGANIZED-EVENTS/LLMs-in-Berlin/" },
   eosforos: { label: "Eosforos", href: "https://xyhtamura.github.io/#eosforos" },
   music: { label: "Music by Xyh Tamura", href: "https://xyhtamura.bandcamp.com/" },
@@ -19,6 +20,7 @@ export const works = {
   impossibility: { label: "The Impossibility of Form in the Mind", href: "https://xyhtamura.github.io/#the-impossibility-of-form-in-the-mind" },
   open4: { label: "Open4 at VIDEOAKTION #7", href: "https://www.attaqueerlevisible.com/videoaktion-7/" },
   drawingTheHours: { label: "Drawing the Hours", href: "https://xyhtamura.github.io/drawing-the-hours/" },
+  cornice: { label: "Cornice", href: "https://xyhtamura.github.io/cornice/" },
   magicStaff: { label: "The Magic Staff", href: "https://xyhtamura.github.io/the-magic-staff/" },
   kikik: { label: "kíkik", href: "https://xyhtamura.github.io/kikik/" },
   physicsThesis: { label: "Physics thesis", href: "https://xyhtamura.github.io/gliese/application%20of%20the%20lagrangian%20thesis.pdf" },
@@ -32,12 +34,13 @@ export const works = {
   secondLife: { label: "Second Life", href: "https://xyhtamura.github.io/#second-life" },
   foamGreenCity: { label: "Foam Green City", href: "https://xyhtamura.github.io/foam-green-city/" },
   fashionPortrait: { label: "Fashion portrait", href: "https://www.instagram.com/p/DOtRiRSAdgQ/" },
+  titanopsis: { label: "Titanopsis calcarea bizarre", href: "https://xyhtamura.github.io/#titanopsis" },
   diceCult: { label: "The Dice Cult", href: "https://www.youtube.com/c/TheDiceCult" },
 };
 
 // Times are relative to the narration. Camera shots clear the destination.
 const cuts = [
-  [2.3, "fashionHour"],
+  [2.3, "fashionHour", "fiveWays"],
   [3.43, "weizenbaum"],
   [4.35, "eosforos"],
   [5.45, "catchment"],
@@ -53,7 +56,7 @@ const cuts = [
   [18.45, "istorya"],
   [20.15, "tanimKalye"],
   [21.45, "open4"],
-  [22.95, "drawingTheHours"],
+  [22.95, "drawingTheHours", "cornice"],
   [24.1, "magicStaff"],
   [25.15, null],
   [27.35, "kikik"],
@@ -70,7 +73,7 @@ const cuts = [
   [44.85, "secondLife"],
   [46, "foamGreenCity"],
   [47, "magicStaff"],
-  [47.8, "fashionPortrait"],
+  [47.8, "fashionPortrait", "titanopsis"],
   [48.65, "diceCult"],
   [49.4, "impossibility"],
   [50.5, null],
@@ -102,8 +105,8 @@ const sidePairs = [
     { label: "Benzaiten", image: "img/works/benzaiten.jpg", href: "https://xyhtamura.github.io/benzaiten/" },
   ],
   [
-    { label: "Of Another Shore", image: "img/works/of-another-shore.jpg", href: "https://xyhtamura.github.io/of-another-shore/" },
-    { label: "Ooid", image: "img/works/ooid.jpg", href: "https://xyhtamura.github.io/sgueltch/goopCodecs/ooid/" },
+    { label: "Timbre 2026 programme", image: new URL("./media/stills/05-timbre-programme.jpg", import.meta.url).href, href: "https://timbreconference.org/timbre2026/schedule/" },
+    { label: "Night Bus talk", image: new URL("./media/stills/05-night-bus-talk.jpg", import.meta.url).href, href: "https://xyhtamura.github.io/#intermedia-musicopoetics" },
   ],
   [
     { label: "Where You Were Last Seen", image: "img/works/where-you-were-last-seen.jpg", href: "https://xyhtamura.github.io/where-you-were-last-seen/" },

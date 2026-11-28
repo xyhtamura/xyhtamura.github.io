@@ -1,4 +1,4 @@
-import { cues, sideCues, works } from "./cues.mjs?v=paired-works";
+import { cues, sideCues, works } from "./cues.mjs?v=titanopsis";
 
 const video = document.querySelector("#intro-video");
 const player = video.parentElement;
@@ -13,8 +13,8 @@ const workList = document.querySelector("#work-list");
 // Both cuts share one edit list, so cue times and captions apply to either file.
 const landscape = matchMedia("(min-width: 35rem) and (min-aspect-ratio: 6/5)");
 const sources = {
-  portrait: "./intro.mp4?v=paired-works",
-  landscape: "./intro-landscape.mp4?v=paired-works",
+  portrait: "./intro.mp4?v=titanopsis",
+  landscape: "./intro-landscape.mp4?v=titanopsis",
 };
 let landscapeFailed = false;
 let captionsLoaded = false;
