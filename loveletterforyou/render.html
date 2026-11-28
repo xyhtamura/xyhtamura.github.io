@@ -2,13 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>ILOVEYOU · render (1080²)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ILOVEYOU · render</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
   html,body{margin:0;background:#111;color:#0ff;font:13px/1.5 "Noto Sans",Segoe UI,sans-serif}
   #wrap{display:flex;gap:18px;padding:18px;align-items:flex-start;flex-wrap:wrap}
-  canvas{width:min(78vh,720px);height:min(78vh,720px);background:#0ff;box-shadow:0 0 0 1px #333}
+  canvas{width:min(78vh,720px,100%);height:auto;background:#0ff;box-shadow:0 0 0 1px #333}
+  canvas.portrait{width:min(43.875vh,405px,100%)}
   #panel{width:300px;display:flex;flex-direction:column;gap:10px}
   button{font:600 13px "Noto Sans",sans-serif;background:#e00000;color:#fff;border:0;
          padding:10px 12px;cursor:pointer}
@@ -50,7 +52,7 @@
 
 <script>
 /* ─────────────────────────────────────────────────────────────────────────────
-   LOVE-LETTER-FOR-YOU · Instagram render · 1080×1080
+   LOVE-LETTER-FOR-YOU · square and portrait renders
 
    The poem is cut in half. Half one runs down from the top-left; half two runs
    down from the bottom-right inside a 180°-rotated frame, so it reads
@@ -67,7 +69,9 @@
    xyhtamura.github.io/critterances/critterances.js) — click + thud grains.
    ───────────────────────────────────────────────────────────────────────────── */
 
-const SIZE = 1080;
+const PORTRAIT = new URLSearchParams(location.search).get("format") === "portrait";
+const WIDTH = 1080, HEIGHT = PORTRAIT ? 1920 : WIDTH;
+const OUTPUT_NAME = PORTRAIT ? "loveletterforyou-vertical" : "loveletterforyou";
 const CFG = { seed:1400, fps:60, dur:6.0, fill:5.0, ins:320, stamp:false };
 
 const CY   = "#00ffff";
@@ -76,8 +80,9 @@ const RED2 = "#ff1414";
 const WHT  = "#ffffff";
 
 const FONT_FAM = '"Noto Sans","Segoe UI",Arial,sans-serif';
-const VERSE_PX = 35, LINE_H = 43, COL_W = 752, X0 = 18, Y0 = 40;
-const PHOTO_K  = 0.46;               // hatetogotoschool.jpg, fraction of the square
+const VERSE_PX = 35, LINE_H = PORTRAIT ? 48 : 43, COL_W = PORTRAIT ? 688 : 752;
+const X0 = PORTRAIT ? 48 : 18, Y0 = PORTRAIT ? 64 : 40;
+const PHOTO_K = PORTRAIT ? 0.50 : 0.46;
 
 const LOVE = "ILOVEYOU";
 const P1_END = 3.00;                 // whole-word replacement finishes here
@@ -135,9 +140,13 @@ const clamp=(v,l,h)=>Math.min(h,Math.max(l,v));
 
 /* ── canvas ───────────────────────────────────────────────────────────────── */
 const cv  = document.getElementById("c");
+cv.height = HEIGHT;
+cv.classList.toggle("portrait", PORTRAIT);
+document.title += ` (${WIDTH}×${HEIGHT})`;
 const ctx = cv.getContext("2d",{alpha:false});
 const scratch = document.createElement("canvas");
-scratch.width = scratch.height = SIZE;
+scratch.width = WIDTH;
+scratch.height = HEIGHT;
 const sctx = scratch.getContext("2d",{alpha:false});
 const log = m=>{const l=document.getElementById("log");l.textContent+=m+"\n";l.scrollTop=l.scrollHeight;};
 
@@ -275,7 +284,7 @@ function layout(col, st){
   let x = X0, y = Y0;
   const sp = SPACE_W();
   for(const it of col.items){
-    if(y > SIZE + LINE_H) break;                 // everything past here is off-frame
+    if(y > HEIGHT + LINE_H) break;               // everything past here is off-frame
     if(it.br){ x = X0; y += LINE_H; continue; }
     if(it.gap){ x = X0; y += LINE_H*0.6; continue; }
 
@@ -294,7 +303,7 @@ function layout(col, st){
       out.push({ s:head, x, y, bold, age });
       s = s.slice(cut);
       x = X0; y += LINE_H;
-      if(y > SIZE + LINE_H) break;
+      if(y > HEIGHT + LINE_H) break;
     }
   }
   return out;
@@ -303,17 +312,18 @@ function layout(col, st){
 /* ── drawing ──────────────────────────────────────────────────────────────── */
 function drawBackplate(t){
   ctx.fillStyle = CY;
-  ctx.fillRect(0,0,SIZE,SIZE);
+  ctx.fillRect(0,0,WIDTH,HEIGHT);
 
   // Win95 Clouds: the sky layer, drifting left, tiled so it never runs out
   if(IMG.clouds){
     const im = IMG.clouds;
-    const k = 1.15 * Math.max(SIZE/im.width, SIZE/im.height);
+    const k = 1.15 * Math.max(WIDTH/im.width, HEIGHT/im.height);
     const w = im.width*k, h = im.height*k;
     ctx.save();
     ctx.globalAlpha = 0.95;
-    const dx = -((t*26) % w), dy = (SIZE-h)/2 + Math.sin(t*0.35)*22;
-    for(let i=-1;i<Math.ceil(SIZE/w)+1;i++) ctx.drawImage(im, dx + i*w, dy, w, h);
+    const dx = (PORTRAIT ? (WIDTH-w)/2 : 0) - ((t*26) % w);
+    const dy = (HEIGHT-h)/2 + Math.sin(t*0.35)*22;
+    for(let i=-1;i<Math.ceil(WIDTH/w)+1;i++) ctx.drawImage(im, dx + i*w, dy, w, h);
     ctx.restore();
   }
 
@@ -321,26 +331,26 @@ function drawBackplate(t){
   ctx.save();
   ctx.globalCompositeOperation = "screen";
   ctx.globalAlpha = 0.34;
-  ctx.fillStyle = CY; ctx.fillRect(0,0,SIZE,SIZE);
+  ctx.fillStyle = CY; ctx.fillRect(0,0,WIDTH,HEIGHT);
   ctx.globalCompositeOperation = "source-over";
   ctx.globalAlpha = 0.26;
-  ctx.fillStyle = CY; ctx.fillRect(0,0,SIZE,SIZE);
+  ctx.fillStyle = CY; ctx.fillRect(0,0,WIDTH,HEIGHT);
   ctx.restore();
 
   // barok -loveletter(vbe) source photo: small, centred, solid — in front of the
   // clouds, behind the text. Breathes very slightly so it isn't a dead sticker.
   if(IMG.school){
     const im = IMG.school;
-    const w = SIZE*PHOTO_K*(1 + Math.sin(t*0.55)*0.012);
+    const w = WIDTH*PHOTO_K*(1 + Math.sin(t*0.55)*0.012);
     const h = w*im.height/im.width;
-    ctx.drawImage(im, (SIZE-w)/2, (SIZE-h)/2, w, h);
+    ctx.drawImage(im, (WIDTH-w)/2, (HEIGHT-h)/2, w, h);
   }
 }
 
 function drawColumn(col, st, t){
   const pieces = layout(col, st);
   ctx.save();
-  if(col.flip){ ctx.translate(SIZE,SIZE); ctx.rotate(Math.PI); }
+  if(col.flip){ ctx.translate(WIDTH,HEIGHT); ctx.rotate(Math.PI); }
   ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
   for(const p of pieces){
     ctx.font = p.bold ? FONT_BLD : FONT_REG;
@@ -364,7 +374,7 @@ function drawFrame(f){
   const st = stateAt(t);
   for(const col of COL) drawColumn(col, st, t);
 
-  // slice glitch as the square saturates
+  // slice glitch as the frame saturates
   const g0 = CFG.fill*0.62;
   const g = clamp((t-g0)/Math.max(0.1, CFG.dur-g0), 0, 1);
   if(g > 0.02){
@@ -372,9 +382,9 @@ function drawFrame(f){
     const n = 4 + Math.floor(g*12);
     const fr = mulberry32(CFG.seed ^ (f*2654435761>>>0));
     for(let i=0;i<n;i++){
-      const sy = Math.floor(fr()*SIZE), h = 6 + Math.floor(fr()*54);
+      const sy = Math.floor(fr()*HEIGHT), h = 6 + Math.floor(fr()*54);
       const off = Math.round((fr()*2-1) * 70 * g);
-      ctx.drawImage(scratch, 0, sy, SIZE, h, off, sy, SIZE, h);
+      ctx.drawImage(scratch, 0, sy, WIDTH, h, off, sy, WIDTH, h);
     }
   }
 
@@ -383,7 +393,7 @@ function drawFrame(f){
   if(CFG.stamp && stt >= 0){
     const k = 1 + Math.max(0, 1 - stt/0.20)*0.30;
     ctx.save();
-    ctx.translate(SIZE/2, SIZE/2); ctx.scale(k,k);
+    ctx.translate(WIDTH/2, HEIGHT/2); ctx.scale(k,k);
     ctx.font = `900 168px ${FONT_FAM}`;
     ctx.textAlign="center"; ctx.textBaseline="middle";
     ctx.lineWidth = 14; ctx.strokeStyle = RED;
@@ -459,7 +469,7 @@ function grain(ac, dest, nb, at, e){
   src.start(at, 0.01); src.stop(at + (thud?0.11:0.04));
 }
 
-// sub drone rising under the flood + one impact where the square closes
+// sub drone rising under the flood + one impact where the frame closes
 function drone(ac, dest, t0){
   const o1 = ac.createOscillator(), o2 = ac.createOscillator();
   const f = ac.createBiquadFilter(), g = ac.createGain();
@@ -560,9 +570,9 @@ const BAT = fps=>`@echo off
 cd /d "%~dp0"
 ffmpeg -y -framerate ${fps} -i frames\\f%%05d.png -i audio.wav ^
   -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -profile:v high -level 4.2 ^
-  -c:a aac -b:a 256k -shortest -movflags +faststart loveletterforyou.mp4
+  -c:a aac -b:a 256k -shortest -movflags +faststart ${OUTPUT_NAME}.mp4
 echo.
-echo done -^> loveletterforyou.mp4
+echo done -^> ${OUTPUT_NAME}.mp4
 pause
 `;
 
@@ -609,8 +619,8 @@ async function quickRecord(){
     const ext = mime.startsWith("video/mp4") ? "mp4" : "webm";
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob(parts,{type:mime}));
-    a.download = `loveletterforyou.${ext}`; a.click();
-    log(`saved loveletterforyou.${ext}  (${mime||"default"})`);
+    a.download = `${OUTPUT_NAME}.${ext}`; a.click();
+    log(`saved ${OUTPUT_NAME}.${ext}  (${mime||"default"})`);
     ac.close();
   };
   mr.start();
@@ -665,7 +675,7 @@ $("scrub").oninput   = e=>{ cancelAnimationFrame(raf); drawFrame(+e.target.value
   }catch(e){ log("! image: "+e.message); }
   readCfg(); build();
   drawFrame(0);
-  log("ready · 1080×1080 · press preview");
+  log(`ready · ${WIDTH}×${HEIGHT} · press preview`);
 })();
 </script>
 </body>
