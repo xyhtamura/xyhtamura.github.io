@@ -8,30 +8,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&family=Averia+Sans+Libre:ital,wght@0,400;0,700;1,400&family=Averia+Serif+Libre:wght@400;700&family=Syne+Mono&display=swap">
-  <link rel="stylesheet" href="player.css?v=landscape-cut">
+  <link rel="stylesheet" href="player.css?v=sage">
 </head>
 <body>
-  <div class="collage" aria-hidden="true">
-    <img class="collage-landscape" src="../img/fashionhour2.jpg" alt="">
-    <img class="collage-cover" src="../img/works/aftergreen.jpg" alt="">
-    <img class="collage-botanical" src="../pfi/media/p14-b.png" alt="">
-    <img class="collage-talk" src="../img/timbre02.jpg" alt="">
-    <img class="collage-paper-page" src="../pfi/media/p16-d.png" alt="">
-    <img class="collage-notation" src="../pfi/media/p06-a.jpg" alt="">
-    <img class="collage-paper" src="../pfi/media/p13-d.png" alt="">
-    <img class="collage-seminar" src="../pfi/media/p16-a.png" alt="">
-    <img class="collage-performance" src="../img/works/manifest.jpg" alt="">
-    <img class="collage-game" src="../img/works/cornice.jpg" alt="">
-    <img class="collage-rays" src="../img/gliese.png" alt="">
-  </div>
-
   <main>
     <header class="page-header">
       <div class="title-block">
         <h1>Xyh Tamura</h1>
         <p class="subtitle">Portfolio video · November 2026</p>
       </div>
-      <a class="intro-jump" href="#intro-text">Read the introduction</a>
+      <a class="intro-jump" href="#intro-text">About Me</a>
     </header>
 
     <div class="stage">
@@ -41,27 +27,61 @@
         <a class="shot-link" id="shot-link" target="_blank" rel="noopener noreferrer" aria-describedby="link-note" hidden>
           <span id="shot-title"></span>
         </a>
+        <a class="shot-link shot-link-companion" id="shot-companion" target="_blank" rel="noopener noreferrer" aria-describedby="link-note" hidden>
+          <span id="shot-companion-title"></span>
+        </a>
+        <div class="side-gallery" data-site-root="../" hidden></div>
       </div>
     </div>
 
     <section class="intro-text" id="intro-text" aria-labelledby="intro-title" tabindex="-1">
-      <h2 id="intro-title">Introduction</h2>
-      <ul>
-        <li>I’m a transdisciplinary artist, researcher, singer-songwriter, and creative technologist.</li>
-        <li>My work spans intermedia art, experimental pop, electronic literature, the sciences, science and technology studies (STS), theory, philosophy, and social research.</li>
-        <li>I build tools and instruments, make video art and games, and work in animation, musical theater, participatory mapping, and arts-based research. My tools, art practice, and research shape one another.</li>
-        <li>I have a BS in physics and am finishing a master’s in creative writing at the University of the Philippines. My <a href="https://xyhtamura.github.io/gliese/application%20of%20the%20lagrangian%20thesis.pdf">physics thesis (PDF)</a> modeled how light rays travel through a medium whose refractive index varies with distance from the center.</li>
-        <li>I’ve worked as a composer and audio engineer for over a decade, with work in film, theater, advertising, and session performance. I also work in graphics, video, writing, fashion, acting, and 3D modeling.</li>
-      </ul>
+      <h2 id="intro-title">About Me</h2>
+      <div class="intro-lists">
+        <div class="intro-roles">
+          <h3>I’m a</h3>
+          <ul>
+            <li>Transdisciplinary Artist-Researcher (anti-disciplinary)</li>
+            <li>Singer-songwriter</li>
+            <li>Creative technologist</li>
+          </ul>
+        </div>
+
+        <div class="intro-background">
+          <h3>My background</h3>
+          <ul>
+            <li><strong>BS in physics</strong> with a <a href="https://xyhtamura.github.io/gliese/application%20of%20the%20lagrangian%20thesis.pdf">thesis on light-ray propagation (PDF)</a></li>
+            <li><strong>Master’s in creative writing in progress</strong> at the University of the Philippines</li>
+            <li><strong>Classical training</strong> in keyboards, voice, and some guitar</li>
+            <li><strong>Over a decade</strong> as a composer and audio engineer</li>
+          </ul>
+        </div>
+
+        <div class="intro-practice">
+          <h3>I do</h3>
+          <ul>
+            <li><strong>Intermedia art</strong>, electronic literature, and creative writing</li>
+            <li><strong>Experimental pop</strong> and songwriting</li>
+            <li><strong>Research</strong> across the sciences, science and technology studies (STS), theory, and philosophy</li>
+            <li><strong>Participatory mapping</strong> and arts-based social research</li>
+            <li><strong>Tools, instruments, and games</strong></li>
+            <li><strong>Film and stage scores</strong>, ad music, audio engineering, and session work</li>
+            <li><strong>Video art and animation</strong>, graphics, and 3D modeling</li>
+            <li><strong>Musical theater</strong>, acting, and fashion</li>
+          </ul>
+          <p>My tools, art, and research shape one another.</p>
+        </div>
+      </div>
     </section>
 
-    <section class="works" aria-labelledby="works-title">
-      <h2 id="works-title">Works in this video</h2>
-      <ul class="work-list" id="work-list"></ul>
-      <p class="link-note" id="link-note">Select a work to open it in a new tab.</p>
-    </section>
+    <details class="works works-disclosure">
+      <summary><h2>Works in this video</h2></summary>
+      <div class="works-content">
+        <p class="link-note" id="link-note">Select a work to open it in a new tab.</p>
+        <ul class="work-list" id="work-list"></ul>
+      </div>
+    </details>
   </main>
 
-  <script type="module" src="player.mjs?v=night-bus"></script>
+  <script type="module" src="player.mjs?v=titanopsis"></script>
 </body>
 </html>
