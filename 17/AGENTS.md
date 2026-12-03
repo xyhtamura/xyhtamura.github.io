@@ -35,7 +35,11 @@ that *is* the poem. Up to **5 pieces** per author.
      within your poem code; please do not modify the template's stylesheet.)"*
      Every piece here trips it and every piece is fine. Ignore that one error;
      any *other* error is real. Settled 2026-08-12 — see 17.md, and do not
-     restructure the style tags to chase a clean report.
+     restructure the style tags to chase a clean report. Nu 26.11.28 and later
+     word the same case differently. One message says the style element must be
+     the first child of its parent, and every CSS rule in it gets a "not allowed
+     outside an @scope rule" message. All of these are the same exemption.
+     Validator: `%LOCALAPPDATA%\vnu\runtime\vnu-runtime-image\bin\vnu.bat`.
 3. **ES6, no more.** Modern JS is fine. No transpilers assumed.
 4. **No external resources, period.** No CDN, no `<link>` fonts, no fetch, no APIs, no
    remote images. The file must work fully **offline** (gallery / air-gapped setting).
