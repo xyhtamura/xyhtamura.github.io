@@ -129,21 +129,31 @@ run it after **every** edit that touches the poem region.
 
 ---
 
-## 5. Autoplay / AudioContext — a settled lesson (don't relitigate)
+## 5. Autoplay / AudioContext
 
-Browsers gate `AudioContext` behind a real **user gesture**. In stock Chrome/Safari the
-context stays `suspended` until an actual click/tap/keydown; **no top-level code can
-resume it**, and `autoplay` policy cannot be bypassed. A silent no-prompt audio page
-just sits there looking dead.
+Browsers gate `AudioContext` behind a **user gesture**. Without one the context stays
+`suspended`, and no top-level code can resume it. A silent page with no prompt looks
+dead.
 
-**Settled decision:** audio pieces show a minimal prompt (`"tap to sing"`) and start on
-first click:
+The gesture does not have to happen on the poem's own page. Measured in Chrome
+2026-12-04 under its default policy: loading the poem directly leaves the context
+`suspended`, but arriving by clicking a same-origin link starts it `running`. A reader
+who opens the poem from the Taper issue's contents page is in the second case.
+Firefox and Safari were not tested.
+
+**Current pattern (revised 2026-12-04 at Xyh's direction, replacing click-only start):**
+start the song when the context reaches `running`, and show a control that reads
+"tap to sing" until then. Where the browser allows sound, the song starts at load.
+Elsewhere, a tap anywhere starts it. Once sound is running, the same control becomes a
+mute toggle on a master gain:
 ```js
-onclick=_=>X.resume().then(_=>U||(U=1,Q.textContent='',verse()));
+X.onstatechange=_=>U||(U=1,P.textContent='mute',P.onclick=_=>P.textContent=(M.gain.value^=1)?'mute':'unmute',V());
+onclick=_=>X.resume();
 ```
-Build the whole audio graph at load so the first sound is immediate on tap. Text-only
-pieces (abakada) have no gesture requirement and **do** start on their own — autostart is
-only forbidden for *audio*, and only because the platform forbids it.
+Mute with a gain node, never `X.suspend()`. Suspending freezes `currentTime` while
+the text timers keep firing, so the song and its text fall out of step. Build the
+whole audio graph at load so the first sound is immediate. Text-only pieces (abakada)
+start on their own.
 
 (The in-app Browser pane's synthetic clicks and screenshots are currently broken; verify
 click-to-start by dispatching a real DOM event — `document.body.click()` — via the
