@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skybox city study</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #070d24; color: #e8edf8; }
+  body { display: flex; align-items: center; justify-content: center; overflow: hidden; font: 12px monospace; }
+  #view { width: min(100vw, 177.7778vh); height: auto; aspect-ratio: 16 / 9; display: block; }
+  #controls { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); background: #0c1638e8; padding: 10px 14px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; width: min(940px, calc(100% - 52px)); }
+  #controls label { display: flex; align-items: center; gap: 6px; }
+  #controls input { width: 165px; accent-color: #87dfff; }
+  #controls input.effect { width: 75px; }
+  #controls button { font: inherit; padding: 6px 10px; border: 1px solid #617497; color: inherit; background: #17264b; cursor: pointer; }
+  #controls button[aria-pressed="true"] { background: #a0e5ff; color: #08152d; }
+  #controls button:disabled { opacity: 0.45; cursor: default; }
+  :focus-visible { outline: 2px solid #aff3ff; outline-offset: 3px; }
+  #controls output { min-width: 105px; }
+  #controls a { color: #e8edf8; }
+  #help { position: fixed; top: 16px; left: 18px; max-width: min(520px, calc(100vw - 60px)); background: #081128bf; padding: 10px 12px; line-height: 1.6; pointer-events: none; }
+  #help strong { display: block; color: #a7ddff; font-weight: normal; }
+  #view { touch-action: none; outline-offset: -3px; }
+  #touch { position: fixed; top: 108px; left: 18px; display: grid; grid-template-columns: repeat(3, 42px); gap: 4px; }
+  #touch button { height: 42px; color: #fff; background: #112448cc; border: 1px solid #617497; touch-action: none; }
+  #touch button:first-child { grid-column: 2; }
+  #touch button:nth-child(2) { grid-column: 1; }
+  [hidden] { display: none !important; }
+  @media (max-width: 760px) { #controls { gap: 8px; } #controls input { width: 115px; } #status { width: 100%; text-align: center; } #help { font-size: 11px; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/threejs/three.module.min.js" } }
+</script>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="A submerged city of mud-brick towers beneath a rippling water surface. In walk mode, use WASD to move and the arrow keys to look." aria-describedby="walk-help"></canvas>
+<aside id="help"><strong>Skybox city</strong><span id="walk-help">Glide in to approach the streets, or select Walk to explore them. Overview returns to the distant view.</span></aside>
+<nav id="touch" aria-label="Walking directions" hidden>
+  <button data-move="forward" aria-label="Move forward">↑</button>
+  <button data-move="left" aria-label="Move left">←</button>
+  <button data-move="back" aria-label="Move backward">↓</button>
+  <button data-move="right" aria-label="Move right">→</button>
+</nav>
+<section id="controls" aria-label="Study controls">
+  <button id="overview">Overview</button>
+  <button id="glide-in">Glide in</button>
+  <button id="glide-out">Glide out</button>
+  <button id="walk" aria-pressed="false">Walk</button>
+  <button id="reset-walk" hidden>Reset walk</button>
+  <button id="play">Play</button>
+  <label>Time <input id="time" type="range" min="0" max="60" value="0" step="0.05"></label>
+  <output id="clock">0.0 s</output>
+  <label>Zoom <input id="zoom" class="effect" type="range" min="0.65" max="2.5" value="1" step="0.05"></label>
+  <label>Light ripples <input id="ripples" class="effect" type="range" min="0" max="1.5" value="0.7" step="0.05"></label>
+  <label>Light rays <input id="rays" class="effect" type="range" min="0" max="1.5" value="0.75" step="0.05"></label>
+  <label>Haze <input id="haze" class="effect" type="range" min="0" max="1.5" value="0.55" step="0.05"></label>
+  <label>Warmth <input id="warmth" class="effect" type="range" min="0" max="1" value="1" step="0.05"></label>
+  <button id="still">Save PNG</button>
+  <button id="export">Render WebM</button>
+  <button id="model" title="Geometry and base colours only; windows, cracks, and light are drawn by the page">Download model (.glb)</button>
+  <a id="download" hidden>Download video</a>
+  <span id="status" role="status"></span>
+</section>
+<script src="./vendor/framecast/webm-muxer.js"></script>
+<script type="module" src="./study.js"></script>
+</body>
+</html>

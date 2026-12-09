@@ -1,0 +1,43 @@
+{
+ "tile": [
+  32,
+  40
+ ],
+ "pad": 4,
+ "cols": 8,
+ "rows": 4,
+ "names": [
+  "curtain closed",
+  "curtain closed",
+  "curtain parted",
+  "curtain parted",
+  "curtain half",
+  "curtain tied",
+  "curtain tied",
+  "shutters",
+  "shutters",
+  "shutter open",
+  "shutter open",
+  "shutters broken",
+  "shutters broken",
+  "clothes",
+  "clothes",
+  "clothes",
+  "clothes",
+  "clothes",
+  "lattice",
+  "lattice",
+  "lattice",
+  "reed blind",
+  "reed blind",
+  "reed blind",
+  "bars",
+  "bars",
+  "boarded",
+  "boarded",
+  "lamp",
+  "lamp",
+  "missing texture",
+  "noise"
+ ]
+}
