@@ -9,6 +9,8 @@ The nested contract in `17/AGENTS.md` remains authoritative for everything
 inside `17/`. Do not add Taper drafts to the public image manifest unless the
 user explicitly asks for that piece to be published.
 
+**No upcoming works on the public website.** Do not list upcoming or unpublished works, publications, or events in `index.html` or `portfolio/data.js` unless Xyh explicitly asks for an exception. Keep upcoming entries in `profiles/cv/cv.md` and `profiles/cv/portfolio.md` and add them to the public site once published or live.
+
 ## Image policy
 
 Use this order of preference:
