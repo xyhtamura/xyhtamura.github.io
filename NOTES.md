@@ -156,3 +156,9 @@ local. No requested Latin production or publication step remains pending.
 
 - Xyh asked to push and to retire the old page, and chose the card rather than the home page. The wall is now `card.html` (was `card-wall.html`; its `.css`, `.js`, `.json` and data files keep the `card-wall` names). The earlier card is `card-old.html`. `index.html` is unchanged. `card/index.html` redirects `/card/`, which returned 404 before.
 - `card-next.html` and `selected/` are published and unlinked.
+
+## 2026-12-19 — Claude Code — larger pictures and more space on the card
+
+- Rows on `card.html` are now 170 to 330 px high (were 110 to 200), sections are spaced further apart, and on a phone the section buttons stay on one scrolling line. Stills are 960 px and loops 640 px, about 9.4 MB, each with a version in its address so a saved offline copy updates.
+- Length from top to contact is now about 8 screens at 800×1280, 8 at 1920×1080, and 18 at 390×844 (was about 3 on the tablet).
+- Checked with `scripts/check-wall.cjs` at those three sizes: no broken pictures or errors, offline reload passes.

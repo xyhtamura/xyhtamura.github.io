@@ -68,6 +68,10 @@ function mark() {
   }
   if (atEnd) current = links.at(-1);
   for (const link of links) link.setAttribute("aria-current", link === current);
+  // On a phone the buttons scroll sideways; keep the current one in view.
+  if (current && bar.scrollWidth > bar.clientWidth) {
+    bar.scrollTo({ left: current.offsetLeft - (bar.clientWidth - current.offsetWidth) / 2 });
+  }
 }
 addEventListener("scroll", () => { queued ||= requestAnimationFrame(mark); }, { passive: true });
 mark();

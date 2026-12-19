@@ -1,6 +1,6 @@
 """Make the wall card's small pictures and loops from card-wall.json.
 
-Writes card/wall/<title>.jpg (720 px) or .mp4 (4 s, silent, 480 px) for every
+Writes card/wall/<title>.jpg (960 px) or .mp4 (4 s, silent, 640 px) for every
 work, plus card-wall.data.js. Existing files are kept unless the source is
 newer; --force remakes them all. --check-links requests every work's link.
 
@@ -47,13 +47,13 @@ def make(work: dict, force: bool) -> dict:
             length = float(probe(src, "format=duration")[0])
             start = min(length * work.get("at", 0.3), max(0.0, length - 4))
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.2f}", "-t", "4", "-i", str(src),
-                            "-vf", "scale='if(gt(iw,ih),480,-2)':'if(gt(iw,ih),-2,480)',fps=20",
+                            "-vf", "scale='if(gt(iw,ih),640,-2)':'if(gt(iw,ih),-2,640)',fps=20",
                             "-an", "-c:v", "libx264", "-crf", "30", "-pix_fmt", "yuv420p",
                             "-movflags", "+faststart", str(dest)], check=True)
         else:
             with Image.open(src) as image:
                 image = ImageOps.exif_transpose(image).convert("RGB")
-                image.thumbnail((720, 720), Image.LANCZOS)
+                image.thumbnail((960, 960), Image.LANCZOS)
                 image.save(dest, quality=80, optimize=True)
     poster = None
     if video:
@@ -98,17 +98,23 @@ def main() -> int:
         raise SystemExit("Missing sources:\n  " + "\n  ".join(missing))
     groups = [{"name": g["name"], "id": slug(g["name"]), "works": [make(w, args.force) for w in g["works"]]}
               for g in manifest["groups"]]
+    works = [w for g in groups for w in g["works"]]
+    names = [f for w in works for f in (w["file"], w["poster"]) if f]
+    # A changed file gets a new address, so a saved offline copy does not keep the old one.
+    for work in works:
+        for key in ("file", "poster"):
+            if work[key]:
+                work[key] += f"?v={(SITE / work[key]).stat().st_size}"
     (SITE / "card-wall.data.js").write_text(
         "// Written by scripts/make-wall.py from card-wall.json. Edit that file.\n"
         "export const GROUPS = " + json.dumps(groups, ensure_ascii=False, indent=1) + ";\n",
         encoding="utf-8", newline="\n")
 
-    works = [w for g in groups for w in g["works"]]
-    kept = {Path(f).name for w in works for f in (w["file"], w["poster"]) if f}
+    kept = {Path(f).name for f in names}
     for stale in OUT.iterdir():
         if stale.name not in kept:
             stale.unlink()
-    size = sum((SITE / f).stat().st_size for w in works for f in (w["file"], w["poster"]) if f)
+    size = sum((SITE / f).stat().st_size for f in names)
     print(f"{len(works)} works, {size / 1e6:.1f} MB")
     if args.check_links:
         for work in works:
