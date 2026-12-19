@@ -151,3 +151,8 @@ local. No requested Latin production or publication step remains pending.
 - Checked with `scripts/check-wall.cjs` in headless Chrome at 800×1280 and 1280×800: no broken pictures or errors, a section chip, one tap, and an offline reload. Not tried on the tablet.
 - Guesses for Xyh to correct: the titles "Portrait", "Sculpture", and "Drawing" for three pictures from the old card, and the kinds given to "Return to Office" (music video) and the other performance clips.
 - Not pushed. Pictures of unpublished work are included.
+
+## 2026-12-19 — Claude Code — the wall is the live card
+
+- Xyh asked to push and to retire the old page, and chose the card rather than the home page. The wall is now `card.html` (was `card-wall.html`; its `.css`, `.js`, `.json` and data files keep the `card-wall` names). The earlier card is `card-old.html`. `index.html` is unchanged. `card/index.html` redirects `/card/`, which returned 404 before.
+- `card-next.html` and `selected/` are published and unlinked.

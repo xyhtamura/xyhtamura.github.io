@@ -79,8 +79,8 @@ viewer.addEventListener("close", () => frame.replaceChildren());
 // Offline copy: the service worker is shared with card-next.
 async function saveForOffline() {
   if (!("serviceWorker" in navigator) || !window.caches) return;
-  await navigator.serviceWorker.register("card-next-sw.js", { scope: "./card-wall" });
-  const urls = ["card-wall.html", "card-wall.css", "card-wall.js", "card-wall.data.js",
+  await navigator.serviceWorker.register("card-next-sw.js", { scope: "./card" });
+  const urls = ["card.html", "card-wall.css", "card-wall.js", "card-wall.data.js",
     "xyh01.jpg", "xyhfavicon.png", "card/qr-site.png",
     ...GROUPS.flatMap(g => g.works.flatMap(w => [w.file, w.poster].filter(Boolean)))];
   const cache = await caches.open("card-next");

@@ -1,4 +1,4 @@
-// Loads card-wall.html in headless Chrome at a tablet size: screenshots each
+// Loads card.html in headless Chrome at a tablet size: screenshots each
 // screenful, taps one tile, follows a section chip, and reloads with no network.
 //   node scripts/check-wall.cjs <output folder> [width height]
 const path = require("path");
@@ -16,7 +16,7 @@ const [out = ".", width = "1280", height = "800"] = process.argv.slice(2);
     page.on("pageerror", e => errors.push(e.message));
     page.on("response", r => { if (r.status() >= 400) errors.push(r.status() + " " + r.url()); });
     const start = Date.now();
-    await page.goto("http://localhost:8000/xyhtamura.github.io/card-wall.html");
+    await page.goto("http://localhost:8000/xyhtamura.github.io/card.html");
     console.log("loaded in ms:", Date.now() - start);
     await page.waitForFunction(() => document.documentElement.dataset.offline, null, { timeout: 60000 });
     const info = await page.evaluate(() => ({
