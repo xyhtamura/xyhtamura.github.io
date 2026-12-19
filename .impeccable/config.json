@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "selected/index.html"
+        ],
+        "createdAt": "2026-12-19T08:06:10.608Z",
+        "reason": "Claude Code: empty img is the picture viewer inherited from the MIT page; selection.mjs sets its src when opened"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "selected/index.html"
+        ],
+        "createdAt": "2026-12-19T08:06:10.804Z",
+        "reason": "Claude Code: computed sizes in Chrome are h1 82px, h2 72px, h3 40px, body 17px; scanner does not follow the stylesheets loaded through base href"
+      }
+    ]
+  }
+}
