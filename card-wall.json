@@ -1,0 +1,90 @@
+{
+  "note": "The wall card. Each work: t title, k kind, src picture or video (path from F:/xyh), at (video start as a fraction), href (public link, path on xyhtamura.github.io or full URL). After editing run: python scripts/make-wall.py",
+  "groups": [
+    { "name": "Music", "works": [
+      { "t": "Know Me Do", "k": "music video", "src": "renderedwork/know-me-do/assembly/know-me-do_v5_social.mp4", "at": 0.3, "href": "https://open.spotify.com/track/6CpZBkguOp7756rLKl9a1m" },
+      { "t": "Live at the keys", "k": "performance", "src": "xyhtamura.github.io/card/mono.mp4" },
+      { "t": "Return to Office", "k": "music video", "src": "xyhtamura.github.io/card/ReturnToOffice.webm" },
+      { "t": "Tao Aves Band", "k": "band performance", "src": "xyhtamura.github.io/card/tao.jpeg", "href": "https://www.youtube.com/watch?v=BAa6jsUCqj8" },
+      { "t": "Tell Me", "k": "music video, as Cyberpaean", "src": "social-video/tellme-edsa-reel/tellme-edsa-reel-v4-tape-audio.mp4", "at": 0.55 },
+      { "t": "xyhnthesizer", "k": "performance on my own synth", "src": "social-video/xyhnthesizer/renders/xyhnthesizer-teaser.mp4", "at": 0.0, "href": "https://www.instagram.com/p/DXrk60ITOau/" },
+      { "t": "Eosforos", "k": "live electronic set", "src": "mit/media/collage/eosforos-live.jpg" },
+      { "t": "Manifest", "k": "live film score", "src": "xyhtamura.github.io/img/works/manifest.jpg", "href": "https://vimeo.com/1019003508" },
+      { "t": "The Magic Staff", "k": "musical theater", "src": "mit/media/collage/singing-finale.jpg", "href": "the-magic-staff/" },
+      { "t": "Aftergreen", "k": "album, as Cyberpaean", "src": "xyhtamura.github.io/img/works/aftergreen.jpg", "href": "https://cyberpaean.bandcamp.com/album/aftergreen" },
+      { "t": "Eosforos EP", "k": "release, as xyhtochrome", "src": "mit/media/collage/eosforos-cover.jpg", "href": "hadeanflare/" },
+      { "t": "Pacing To", "k": "album, as masm+xyh", "src": "mit/media/collage/singing-pacing-to.jpg", "href": "https://masmxyh.bandcamp.com/album/pacing-to" },
+      { "t": "Desiderata", "k": "drone release", "src": "xyhtamura.github.io/img/desiderata.jpg", "href": "https://xyhtamura.bandcamp.com/album/desiderata" },
+      { "t": "Handaan", "k": "film score", "src": "xyhtamura.github.io/card/handaan.jpg", "href": "https://vimeo.com/257075950/16254d49cb" },
+      { "t": "Palibut-Libot", "k": "film score", "src": "xyhtamura.github.io/card/palibut.jpg", "href": "https://vimeo.com/245099254/f42219fc27" },
+      { "t": "Memory of Jaro", "k": "documentary score and sound", "src": "xyhtamura.github.io/card/jaro.jpeg", "href": "https://youtu.be/ulzUkRW31S4" },
+      { "t": "Carte d'Or", "k": "advertisement music", "src": "xyhtamura.github.io/card/carte.jpeg" }
+    ] },
+    { "name": "Film & Video", "works": [
+      { "t": "The Impossibility of Form in the Mind", "k": "animated short", "src": "xyhtamura.github.io/card/impossibility-form.webm", "href": "https://youtu.be/BXfktUThxjs" },
+      { "t": "Fashion Hour Omnipresence", "k": "videopoem", "src": "xyhtamura.github.io/card/fashion-hour.webm", "href": "https://www.instagram.com/p/DdhDkZMz4zr/" },
+      { "t": "In the Outer Hallway", "k": "animated video", "src": "renderedwork/in-the-outer-hallway/renders/export/in-the-outer-hallway-vertical-subtitled-1080x1920-30fps-social.mp4", "at": 0.15 },
+      { "t": "XP Fountain", "k": "animated video", "src": "renderedwork/xp-fountain/xp-fountain-square.mp4", "at": 0.5 },
+      { "t": "Harvests Happen", "k": "animation", "src": "xyhtamura.github.io/img/works/harvests-happen.jpg", "href": "harvests-happen/" },
+      { "t": "Open4", "k": "video art", "src": "xyhtamura.github.io/img/works/open4.jpg", "href": "open4/" },
+      { "t": "Of Another Shore", "k": "interactive film-poem", "src": "xyhtamura.github.io/img/works/of-another-shore.jpg", "href": "of-another-shore/" }
+    ] },
+    { "name": "Games & Worlds", "works": [
+      { "t": "Drawing the Hours", "k": "tablet game", "src": "xyhtamura.github.io/img/works/drawing-the-hours-embed.jpg", "href": "drawing-the-hours/" },
+      { "t": "Foam Green City", "k": "3D walkthrough", "src": "xyhtamura.github.io/img/works/foam-green-city.png", "href": "foam-green-city/" },
+      { "t": "Five Ways Through", "k": "interactive pieces", "src": "xyhtamura.github.io/img/works/five-ways-through.jpg", "href": "five-ways-through/" },
+      { "t": "TOUCH-SCREEN", "k": "arcade exhibition", "src": "xyhtamura.github.io/img/works/somewarez-multicart.png", "href": "somewarez-multicart/" },
+      { "t": "Ombak Lock", "k": "game", "src": "xyhtamura.github.io/img/ombak-lock2.png", "href": "ombak-lock/" },
+      { "t": "Cornice", "k": "game", "src": "xyhtamura.github.io/img/works/cornice.jpg", "href": "cornice/" },
+      { "t": "Catchment", "k": "physics arcade game", "src": "xyhtamura.github.io/img/works/catchment.jpg", "href": "catchment/" },
+      { "t": "Orchard Estate", "k": "walkable world", "src": "orchard-estate/stills/default.png" },
+      { "t": "Skybox City", "k": "3D city study", "src": "social-video/skybox-city-reel/skybox-city-reel-v5.mp4", "at": 0.2 },
+      { "t": "Second Life", "k": "virtual fashion and music", "src": "xyhtamura.github.io/card/sl.webm", "href": "sl/arbzn.html" }
+    ] },
+    { "name": "Art & Fashion", "works": [
+      { "t": "Tanim-Kalye", "k": "biennial installation", "src": "mit/media/collage/tanim-window.jpg", "href": "tanim-kalye/" },
+      { "t": "Insulae Incognitae", "k": "installation", "src": "xyhtamura.github.io/card/insulae.mp4", "href": "insulae-incognitae/" },
+      { "t": "Titanopsis calcarea bizarre", "k": "wearable suite", "src": "xyhtamura.github.io/tcb.jpg" },
+      { "t": "Portrait", "k": "styling and makeup", "src": "xyhtamura.github.io/card/fash.jpeg" },
+      { "t": "Sculpture", "k": "object", "src": "xyhtamura.github.io/card/sculpt.jpeg" },
+      { "t": "Drawing", "k": "colored pencil", "src": "xyhtamura.github.io/card/buds.jpeg" }
+    ] },
+    { "name": "Apps & Tools", "works": [
+      { "t": "The Unbounded Organ", "k": "browser instrument", "src": "xyhtamura.github.io/img/unboundedorgan1.png", "href": "unbounded-organ/" },
+      { "t": "TaboTa", "k": "score editor for sound, video, text", "src": "mit/media/collage/tabota-roll.jpg", "href": "tabota/" },
+      { "t": "Cytophones", "k": "touch instruments", "src": "mit/media/collage/cytophones-halocline.jpg", "href": "cytophone/" },
+      { "t": "Gliese", "k": "echo simulator", "src": "mit/media/collage/gliese-rays.jpg", "href": "gliese/" },
+      { "t": "Anexacta", "k": "equation synthesizers", "src": "mit/media/collage/anexacta-cella.jpg", "href": "anexacta/aliquoto/" },
+      { "t": "Physa", "k": "circuit synthesizer", "src": "mit/media/collage/anexacta-physa.jpg", "href": "physa/" },
+      { "t": "Confluence", "k": "synthesizer", "src": "confluence/stills/drawn.png" },
+      { "t": "Hindcasts", "k": "audio and video effects", "src": "mit/media/collage/hindcasts-remanence.jpg", "href": "hindcasts/" },
+      { "t": "DHuenut", "k": "color tool", "src": "mit/media/collage/hindcasts-dhuenut.jpg", "href": "dhuenut/" },
+      { "t": "Sgueltch", "k": "image glitch tools", "src": "mit/media/collage/sgueltch-lesions.jpg", "href": "sgueltch/" },
+      { "t": "Benzaiten", "k": "video synthesizer", "src": "xyhtamura.github.io/img/works/benzaiten.jpg", "href": "benzaiten/" },
+      { "t": "Stanzuary", "k": "3D text editor", "src": "xyhtamura.github.io/card/stanzuary.webm", "href": "stanzuary/" },
+      { "t": "GaHueMa", "k": "color app", "src": "xyhtamura.github.io/card/gahuema.webm", "href": "gahuema/" },
+      { "t": "DriftHam", "k": "radio player", "src": "xyhtamura.github.io/img/driftham.jpg", "href": "driftham/" },
+      { "t": "W2XDX", "k": "scanning artifacts", "src": "xyhtamura.github.io/img/works/w2xdx.jpg", "href": "w2xdx/" },
+      { "t": "Xyh Fonts", "k": "typefaces", "src": "xyhtamura.github.io/img/works/xyh-fonts.jpg", "href": "fonts/" }
+    ] },
+    { "name": "Writing", "works": [
+      { "t": "Plasticoid", "k": "collage poems", "src": "xyhtamura.github.io/card/plasticoid.mp4", "href": "plasticoid/" },
+      { "t": "LOVE-LETTER-FOR-YOU.TXT", "k": "electronic literature", "src": "xyhtamura.github.io/card/iloveyou.webm", "href": "loveletterforyou/" },
+      { "t": "Table of Metalloids", "k": "electronic literature", "src": "mit/media/collage/elit-metalloids.jpg", "href": "table-of-metalloids/" },
+      { "t": "KuboCities", "k": "web piece", "src": "xyhtamura.github.io/card/kubo.mp4", "href": "kubocities/" },
+      { "t": "Shook", "k": "videopoetry", "src": "xyhtamura.github.io/img/shook1.jpg", "href": "shook/" },
+      { "t": "a landline imagining a line probe", "k": "sound poem", "src": "xyhtamura.github.io/img/works/landline.jpg", "href": "landline/" },
+      { "t": "Kíkik", "k": "text poem from cicadas", "src": "mit/media/collage/tabota-kikik-poem.jpg", "href": "kikik/" },
+      { "t": "Cybernetic Inquiry", "k": "mock-academic paper", "src": "xyhtamura.github.io/img/cybernetic1.jpg", "href": "cybernetic-inquiry/" }
+    ] },
+    { "name": "Research", "works": [
+      { "t": "Istorya sang Bȧlatyagon", "k": "participatory research", "src": "mit/media/collage/istorya-workshop.jpg", "href": "istorya-sang-balatyagon/" },
+      { "t": "Affect Atlas", "k": "participatory map", "src": "mit/media/collage/istorya-map.jpg", "href": "istorya-sang-balatyagon/" },
+      { "t": "Night Bus", "k": "conference talk", "src": "xyhtamura.github.io/card/upv.jpeg" },
+      { "t": "Feeling Together", "k": "research seminar", "src": "xyhtamura.github.io/card/nanyang.jpeg" },
+      { "t": "Dungeon Synth", "k": "conference talk", "src": "xyhtamura.github.io/card/ds.mp4", "href": "https://www.researchgate.net/publication/401526519_Dungeon_Synth_as_Transcultural_and_Transtemporal_Construction_Synthetic_Medievalisms" },
+      { "t": "Element Projections", "k": "science communication", "src": "xyhtamura.github.io/img/works/element-projections.jpg", "href": "element-projections/" },
+      { "t": "Composition Without Audition", "k": "paper", "src": "xyhtamura.github.io/pfr/media/paper-composition-without-audition.jpg", "href": "https://www.researchgate.net/publication/414228002_Composition_Without_Audition" }
+    ] }
+  ]
+}

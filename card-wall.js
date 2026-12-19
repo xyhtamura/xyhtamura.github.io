@@ -1,0 +1,90 @@
+import { GROUPS } from "./card-wall.data.js";
+
+const bar = document.querySelector("#bar");
+const viewer = document.querySelector("#viewer");
+const frame = viewer.querySelector(".frame");
+const open = viewer.querySelector("a");
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+
+function media(work, eager) {
+  if (!work.video) return el("img", { src: work.file, alt: "", loading: eager ? "eager" : "lazy", width: work.w, height: work.h });
+  const video = el("video", { src: work.file, poster: work.poster, muted: true, loop: true, playsInline: true, preload: "none" });
+  video.setAttribute("muted", "");
+  return video;
+}
+
+// Only loops on screen run.
+const onScreen = new IntersectionObserver(entries => {
+  for (const { target, isIntersecting } of entries) {
+    if (isIntersecting) target.play().catch(() => {});
+    else target.pause();
+  }
+});
+
+function show(work) {
+  const node = media(work, true);
+  if (work.video) node.autoplay = true;
+  frame.replaceChildren(node);
+  viewer.querySelector("h2").textContent = work.t;
+  viewer.querySelector("p").textContent = work.k;
+  open.hidden = !work.href;
+  if (work.href) open.href = work.href;
+  viewer.showModal();
+}
+
+let count = 0;
+for (const group of GROUPS) {
+  const tiles = el("div", { className: "tiles" });
+  for (const work of group.works) {
+    const node = media(work, ++count <= 16);
+    if (work.video) onScreen.observe(node);
+    const tile = el("button", { type: "button", className: "tile" }, node);
+    tile.setAttribute("aria-label", `${work.t}, ${work.k}`);
+    tile.style.setProperty("--r", (work.w / work.h).toFixed(3));
+    tile.addEventListener("click", () => show(work));
+    tiles.append(tile);
+  }
+  document.querySelector("#groups").append(el("section", { id: group.id, className: "group" },
+    el("h2", { textContent: group.name }), tiles));
+}
+
+const links = [...GROUPS, { id: "contact", name: "Contact" }]
+  .map(({ id, name }) => el("a", { href: "#" + id, textContent: name }));
+bar.append(...links);
+
+// Mark the section under the bar.
+let queued = 0;
+function mark() {
+  queued = 0;
+  const atEnd = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+  let current = null;
+  for (const link of links) {
+    if (document.querySelector(link.hash).getBoundingClientRect().top < innerHeight * 0.35) current = link;
+  }
+  if (atEnd) current = links.at(-1);
+  for (const link of links) link.setAttribute("aria-current", link === current);
+}
+addEventListener("scroll", () => { queued ||= requestAnimationFrame(mark); }, { passive: true });
+mark();
+
+viewer.querySelector("button").addEventListener("click", () => viewer.close());
+viewer.addEventListener("click", event => { if (event.target === viewer) viewer.close(); });
+viewer.addEventListener("close", () => frame.replaceChildren());
+
+// Offline copy: the service worker is shared with card-next.
+async function saveForOffline() {
+  if (!("serviceWorker" in navigator) || !window.caches) return;
+  await navigator.serviceWorker.register("card-next-sw.js", { scope: "./card-wall" });
+  const urls = ["card-wall.html", "card-wall.css", "card-wall.js", "card-wall.data.js",
+    "xyh01.jpg", "xyhfavicon.png", "card/qr-site.png",
+    ...GROUPS.flatMap(g => g.works.flatMap(w => [w.file, w.poster].filter(Boolean)))];
+  const cache = await caches.open("card-next");
+  await Promise.all(urls.map(async url => { if (!(await cache.match(url))) await cache.add(url); }));
+  document.documentElement.dataset.offline = "saved";
+}
+saveForOffline().catch(() => { document.documentElement.dataset.offline = "failed"; });
