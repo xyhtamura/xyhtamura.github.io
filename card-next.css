@@ -1,0 +1,88 @@
+:root {
+  --ground: hsl(258 38% 17%);
+  --ground-2: hsl(228 34% 22%);
+  --ink: hsl(44 68% 93%);
+  --amber: hsl(42 84% 72%);
+  --aqua: hsl(166 58% 62%);
+  --pink: hsl(10 68% 78%);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(120% 90% at 18% 8%, var(--ground-2), var(--ground) 68%);
+  color: var(--ink);
+  font-family: "Averia Sans Libre", sans-serif;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--aqua); outline-offset: 2px; }
+
+#stage { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 14px 16px 6px; gap: 10px; touch-action: none; }
+h1, h2 { margin: 0; font-family: "Averia Gruesa Libre", serif; font-weight: 400; line-height: 1.05; }
+h2 { font-size: clamp(1.5rem, 3.6vmin, 2.4rem); color: var(--amber); padding-left: 6px; }
+.cluster { flex: 1; min-height: 0; position: relative; }
+
+.tile {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: hsl(250 30% 26%);
+  border-radius: 22px 9px 26px 12px;
+  box-shadow: 0 8px 22px hsl(264 60% 7% / .55);
+}
+.tile:nth-child(3n+2) { border-radius: 9px 24px 11px 28px; }
+.tile:nth-child(3n) { border-radius: 30px 14px 9px 20px; }
+.tile img, .tile video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tile span {
+  position: absolute; inset: auto 8px 8px 8px;
+  padding: 4px 10px 5px;
+  border-radius: 14px 6px 16px 8px;
+  background: hsl(258 45% 15% / .86);
+  font-size: clamp(.75rem, 1.9vmin, 1.05rem);
+  text-align: center;
+}
+.tile[aria-pressed="true"] { box-shadow: 0 0 0 4px var(--aqua), 0 8px 22px hsl(264 60% 7% / .55); }
+
+/* opening screen */
+.hello { display: flex; gap: 16px; align-items: center; flex: none; }
+.hello img { width: clamp(84px, 17vmin, 170px); aspect-ratio: 1; object-fit: cover; border-radius: 46% 54% 42% 58% / 52% 44% 56% 48%; }
+.hello h1 { font-size: clamp(2.2rem, 7vmin, 4.6rem); color: var(--pink); }
+.hello p { margin: 4px 0 0; font-size: clamp(1rem, 2.6vmin, 1.6rem); max-width: 34ch; }
+
+/* last screen */
+.contact { flex: 1; min-height: 0; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; align-items: center; gap: 28px 40px; }
+.contact img { width: min(54vmin, 420px); border-radius: 34px 14px 40px 18px; }
+.contact ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; font-size: clamp(1.1rem, 3vmin, 1.8rem); }
+.contact a { color: var(--aqua); }
+.contact small { display: block; color: var(--pink); font-size: 1rem; min-height: 1.3em; }
+
+#bar { flex: none; display: flex; align-items: center; gap: 8px; padding: 6px 10px max(10px, env(safe-area-inset-bottom)); }
+#groups { flex: 1; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 8px; }
+#bar button {
+  min-height: 46px; min-width: 46px; padding: 6px 14px;
+  border: 0;
+  border-radius: 48% 52% 44% 56% / 60% 56% 44% 40%;
+  background: linear-gradient(165deg, hsl(285 42% 48%), hsl(252 40% 30%) 62%);
+  box-shadow: inset 0 2px 3px hsl(285 90% 88% / .5), 0 4px 10px hsl(264 60% 6% / .5);
+  font-size: clamp(.95rem, 2.3vmin, 1.25rem);
+}
+#bar button[data-step] { font-size: 1.9rem; line-height: 1; }
+#bar button[aria-current="true"] { background: linear-gradient(165deg, var(--amber), hsl(22 74% 62%)); color: hsl(262 55% 14%); }
+
+#viewer { border: 0; padding: 0; background: transparent; max-width: 100vw; max-height: 100dvh; }
+#viewer img { display: block; max-width: 96vw; max-height: 94dvh; border-radius: 16px 7px 18px 9px; }
+#viewer::backdrop { background: hsl(262 50% 8% / .94); }
+
+#attract { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; background: var(--ground); z-index: 5; }
+#attract[hidden] { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .cluster, .contact { animation: arrive .35s cubic-bezier(.2,.7,.3,1); }
+  @keyframes arrive { from { opacity: 0; transform: translateY(14px) scale(.985); } }
+}
