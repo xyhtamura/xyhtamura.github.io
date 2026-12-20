@@ -33,7 +33,7 @@
       { "t": "Drawing the Hours", "k": "tablet game", "src": "xyhtamura.github.io/img/works/drawing-the-hours-embed.jpg", "href": "drawing-the-hours/" },
       { "t": "Foam Green City", "k": "3D walkthrough", "src": "xyhtamura.github.io/img/works/foam-green-city.png", "href": "foam-green-city/" },
       { "t": "Five Ways Through", "k": "interactive pieces", "src": "xyhtamura.github.io/img/works/five-ways-through.jpg", "href": "five-ways-through/" },
-      { "t": "TOUCH-SCREEN", "k": "arcade exhibition", "src": "xyhtamura.github.io/img/works/somewarez-multicart.png", "href": "somewarez-multicart/" },
+      { "t": "TOUCH-SCREEN", "k": "games exhibit, SomeWarez, Manila", "src": "xyhtamura.github.io/card/posters/touch-screen-exhibit.jpg", "href": "somewarez-multicart/" },
       { "t": "Ombak Lock", "k": "game", "src": "xyhtamura.github.io/img/ombak-lock2.png", "href": "ombak-lock/" },
       { "t": "Cornice", "k": "game", "src": "xyhtamura.github.io/img/works/cornice.jpg", "href": "cornice/" },
       { "t": "Catchment", "k": "physics arcade game", "src": "xyhtamura.github.io/img/works/catchment.jpg", "href": "catchment/" },
@@ -42,6 +42,7 @@
       { "t": "Second Life", "k": "virtual fashion and music", "src": "xyhtamura.github.io/card/sl.webm", "href": "sl/arbzn.html" }
     ] },
     { "name": "Art & Fashion", "works": [
+      { "t": "Proposal for (An)other History", "k": "group exhibition, 98B, 2025", "src": "xyhtamura.github.io/card/posters/proposal-history.jpg" },
       { "t": "Tanim-Kalye", "k": "biennial installation", "src": "mit/media/collage/tanim-window.jpg", "href": "tanim-kalye/" },
       { "t": "Insulae Incognitae", "k": "installation", "src": "xyhtamura.github.io/card/insulae.mp4", "href": "insulae-incognitae/" },
       { "t": "Titanopsis calcarea bizarre", "k": "wearable suite", "src": "xyhtamura.github.io/tcb.jpg" },

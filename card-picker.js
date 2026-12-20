@@ -8,7 +8,10 @@ const status = document.querySelector("#status");
 
 const saved = await fetch("card-wall.picks.json", { cache: "no-store" })
   .then(r => (r.ok ? r.json() : {})).catch(() => ({}));
-const stored = localStorage.getItem(DRAFT);
+// A draft made against older saved picks is dropped, so it cannot undo them.
+const savedKey = JSON.stringify(saved);
+const stored = localStorage.getItem(DRAFT + "-base") === savedKey ? localStorage.getItem(DRAFT) : null;
+if (!stored) localStorage.removeItem(DRAFT);
 let groups = build(stored ? JSON.parse(stored) : saved);
 
 function build(picks) {
@@ -22,6 +25,7 @@ function asText() {
 
 function changed(message) {
   localStorage.setItem(DRAFT, asText());
+  localStorage.setItem(DRAFT + "-base", savedKey);
   status.textContent = message;
   render();
 }

@@ -173,3 +173,9 @@ local. No requested Latin production or publication step remains pending.
 - `card-picker.html` shows, hides, and reorders works per section. Save writes `card-wall.picks.json` (Chrome asks for the file once); Copy picks puts the same text on the clipboard. `card.html?draft` previews unsaved picks. Three spare posters start hidden (`"off": true` in `card-wall.json`): Timbre 2026, the LLM workshop, and Artem Zine 3.
 - Checked with `scripts/check-picker.cjs` and `scripts/check-wall.cjs` (phone and tablet). Saving was tested against a browser-private file, not the real one.
 - Open: Music still shows all 17; Xyh will pick.
+
+## 2026-12-20 — Claude Code — two exhibition posters on the card
+
+- Art & Fashion: added a still of the Proposal for (An)other History poster (98B, 2025). Games: the TOUCH-SCREEN tile is now the exhibition poster, joined from its two halves, and is shown again. Each comes first in its section.
+- `card-picker.js` now drops a draft made against older saved picks, so it cannot undo a published change.
+- Checked with `scripts/check-wall.cjs` and `scripts/check-picker.cjs`.

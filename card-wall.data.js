@@ -344,11 +344,11 @@ export const GROUPS = [
     "id": "touch-screen",
     "off": false,
     "t": "TOUCH-SCREEN",
-    "k": "arcade exhibition",
+    "k": "games exhibit, SomeWarez, Manila",
     "href": "https://xyhtamura.github.io/somewarez-multicart/",
-    "file": "card/wall/touch-screen.jpg?v=85953",
+    "file": "card/wall/touch-screen.jpg?v=90799",
     "w": 960,
-    "h": 750,
+    "h": 601,
     "video": false,
     "poster": null
    },
@@ -430,6 +430,18 @@ export const GROUPS = [
   "name": "Art & Fashion",
   "id": "art-fashion",
   "works": [
+   {
+    "id": "proposal-for-an-other-history",
+    "off": false,
+    "t": "Proposal for (An)other History",
+    "k": "group exhibition, 98B, 2025",
+    "href": null,
+    "file": "card/wall/proposal-for-an-other-history.jpg?v=140158",
+    "w": 720,
+    "h": 900,
+    "video": false,
+    "poster": null
+   },
    {
     "id": "tanim-kalye",
     "off": false,
