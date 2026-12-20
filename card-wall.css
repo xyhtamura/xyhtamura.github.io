@@ -53,6 +53,8 @@ main { padding: 0 clamp(10px, 2.5vw, 40px) 40px; }
 
 .group { padding-top: clamp(40px, 8vmin, 90px); }
 .group h2 { font-size: clamp(1.6rem, 4vmin, 2.6rem); color: var(--amber); padding: 0 6px 16px; }
+/* posters carry text, so their section has taller rows */
+#research { --row: clamp(240px, 40vmin, 440px); }
 .tiles { display: flex; flex-wrap: wrap; gap: var(--gap); }
 /* justified rows: each picture keeps its shape and grows to fill its row */
 .tile {

@@ -166,3 +166,10 @@ local. No requested Latin production or publication step remains pending.
 - Rows on `card.html` are now 170 to 330 px high (were 110 to 200), sections are spaced further apart, and on a phone the section buttons stay on one scrolling line. Stills are 960 px and loops 640 px, about 9.4 MB, each with a version in its address so a saved offline copy updates.
 - Length from top to contact is now about 8 screens at 800×1280, 8 at 1920×1080, and 18 at 390×844 (was about 3 on the tablet).
 - Checked with `scripts/check-wall.cjs` at those three sizes: no broken pictures or errors, offline reload passes.
+
+## 2026-12-20 — Claude Code — posters on the card, and a picker
+
+- Research: added the Loab tile (`card/loab.png`, drawn by `scripts/make-loab-card.cjs` from the DH2027 figures), the KOSMICA and Practice Sharing posters; removed Element Projections and Composition Without Audition. Posters come first and the section has taller rows. Film: the Open4 tile is now the attaque[e]r le visible poster. Posters are copies of Xyh's Instagram downloads, in `card/posters/`.
+- `card-picker.html` shows, hides, and reorders works per section. Save writes `card-wall.picks.json` (Chrome asks for the file once); Copy picks puts the same text on the clipboard. `card.html?draft` previews unsaved picks. Three spare posters start hidden (`"off": true` in `card-wall.json`): Timbre 2026, the LLM workshop, and Artem Zine 3.
+- Checked with `scripts/check-picker.cjs` and `scripts/check-wall.cjs` (phone and tablet). Saving was tested against a browser-private file, not the real one.
+- Open: Music still shows all 17; Xyh will pick.

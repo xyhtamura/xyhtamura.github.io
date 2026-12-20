@@ -5,6 +5,8 @@ export const GROUPS = [
   "id": "music",
   "works": [
    {
+    "id": "know-me-do",
+    "off": false,
     "t": "Know Me Do",
     "k": "music video",
     "href": "https://open.spotify.com/track/6CpZBkguOp7756rLKl9a1m",
@@ -15,6 +17,8 @@ export const GROUPS = [
     "poster": "card/wall/know-me-do-still.jpg?v=69728"
    },
    {
+    "id": "live-at-the-keys",
+    "off": false,
     "t": "Live at the keys",
     "k": "performance",
     "href": null,
@@ -25,6 +29,8 @@ export const GROUPS = [
     "poster": "card/wall/live-at-the-keys-still.jpg?v=22165"
    },
    {
+    "id": "return-to-office",
+    "off": false,
     "t": "Return to Office",
     "k": "music video",
     "href": null,
@@ -35,6 +41,8 @@ export const GROUPS = [
     "poster": "card/wall/return-to-office-still.jpg?v=31095"
    },
    {
+    "id": "tao-aves-band",
+    "off": false,
     "t": "Tao Aves Band",
     "k": "band performance",
     "href": "https://www.youtube.com/watch?v=BAa6jsUCqj8",
@@ -45,6 +53,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "tell-me",
+    "off": false,
     "t": "Tell Me",
     "k": "music video, as Cyberpaean",
     "href": null,
@@ -55,6 +65,8 @@ export const GROUPS = [
     "poster": "card/wall/tell-me-still.jpg?v=28634"
    },
    {
+    "id": "xyhnthesizer",
+    "off": false,
     "t": "xyhnthesizer",
     "k": "performance on my own synth",
     "href": "https://www.instagram.com/p/DXrk60ITOau/",
@@ -65,6 +77,8 @@ export const GROUPS = [
     "poster": "card/wall/xyhnthesizer-still.jpg?v=32721"
    },
    {
+    "id": "eosforos",
+    "off": false,
     "t": "Eosforos",
     "k": "live electronic set",
     "href": null,
@@ -75,6 +89,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "manifest",
+    "off": false,
     "t": "Manifest",
     "k": "live film score",
     "href": "https://vimeo.com/1019003508",
@@ -85,6 +101,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "the-magic-staff",
+    "off": false,
     "t": "The Magic Staff",
     "k": "musical theater",
     "href": "https://xyhtamura.github.io/the-magic-staff/",
@@ -95,6 +113,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "aftergreen",
+    "off": false,
     "t": "Aftergreen",
     "k": "album, as Cyberpaean",
     "href": "https://cyberpaean.bandcamp.com/album/aftergreen",
@@ -105,6 +125,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "eosforos-ep",
+    "off": false,
     "t": "Eosforos EP",
     "k": "release, as xyhtochrome",
     "href": "https://xyhtamura.github.io/hadeanflare/",
@@ -115,6 +137,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "pacing-to",
+    "off": false,
     "t": "Pacing To",
     "k": "album, as masm+xyh",
     "href": "https://masmxyh.bandcamp.com/album/pacing-to",
@@ -125,6 +149,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "desiderata",
+    "off": false,
     "t": "Desiderata",
     "k": "drone release",
     "href": "https://xyhtamura.bandcamp.com/album/desiderata",
@@ -135,6 +161,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "handaan",
+    "off": false,
     "t": "Handaan",
     "k": "film score",
     "href": "https://vimeo.com/257075950/16254d49cb",
@@ -145,6 +173,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "palibut-libot",
+    "off": false,
     "t": "Palibut-Libot",
     "k": "film score",
     "href": "https://vimeo.com/245099254/f42219fc27",
@@ -155,6 +185,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "memory-of-jaro",
+    "off": false,
     "t": "Memory of Jaro",
     "k": "documentary score and sound",
     "href": "https://youtu.be/ulzUkRW31S4",
@@ -165,6 +197,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "carte-d-or",
+    "off": false,
     "t": "Carte d'Or",
     "k": "advertisement music",
     "href": null,
@@ -181,6 +215,8 @@ export const GROUPS = [
   "id": "film-video",
   "works": [
    {
+    "id": "the-impossibility-of-form-in-the-mind",
+    "off": false,
     "t": "The Impossibility of Form in the Mind",
     "k": "animated short",
     "href": "https://youtu.be/BXfktUThxjs",
@@ -191,6 +227,8 @@ export const GROUPS = [
     "poster": "card/wall/the-impossibility-of-form-in-the-mind-still.jpg?v=30415"
    },
    {
+    "id": "fashion-hour-omnipresence",
+    "off": false,
     "t": "Fashion Hour Omnipresence",
     "k": "videopoem",
     "href": "https://www.instagram.com/p/DdhDkZMz4zr/",
@@ -201,6 +239,8 @@ export const GROUPS = [
     "poster": "card/wall/fashion-hour-omnipresence-still.jpg?v=25607"
    },
    {
+    "id": "in-the-outer-hallway",
+    "off": false,
     "t": "In the Outer Hallway",
     "k": "animated video",
     "href": null,
@@ -211,6 +251,8 @@ export const GROUPS = [
     "poster": "card/wall/in-the-outer-hallway-still.jpg?v=18178"
    },
    {
+    "id": "xp-fountain",
+    "off": false,
     "t": "XP Fountain",
     "k": "animated video",
     "href": null,
@@ -221,6 +263,8 @@ export const GROUPS = [
     "poster": "card/wall/xp-fountain-still.jpg?v=78491"
    },
    {
+    "id": "harvests-happen",
+    "off": false,
     "t": "Harvests Happen",
     "k": "animation",
     "href": "https://xyhtamura.github.io/harvests-happen/",
@@ -231,16 +275,20 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "open4",
+    "off": false,
     "t": "Open4",
-    "k": "video art",
+    "k": "video art, screened at attaque[e]r le visible",
     "href": "https://xyhtamura.github.io/open4/",
-    "file": "card/wall/open4.jpg?v=49982",
-    "w": 960,
-    "h": 720,
-    "video": false,
-    "poster": null
+    "file": "card/wall/open4.mp4?v=44145",
+    "w": 512,
+    "h": 640,
+    "video": true,
+    "poster": "card/wall/open4-still.jpg?v=48062"
    },
    {
+    "id": "of-another-shore",
+    "off": false,
     "t": "Of Another Shore",
     "k": "interactive film-poem",
     "href": "https://xyhtamura.github.io/of-another-shore/",
@@ -257,6 +305,8 @@ export const GROUPS = [
   "id": "games-worlds",
   "works": [
    {
+    "id": "drawing-the-hours",
+    "off": false,
     "t": "Drawing the Hours",
     "k": "tablet game",
     "href": "https://xyhtamura.github.io/drawing-the-hours/",
@@ -267,6 +317,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "foam-green-city",
+    "off": false,
     "t": "Foam Green City",
     "k": "3D walkthrough",
     "href": "https://xyhtamura.github.io/foam-green-city/",
@@ -277,6 +329,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "five-ways-through",
+    "off": false,
     "t": "Five Ways Through",
     "k": "interactive pieces",
     "href": "https://xyhtamura.github.io/five-ways-through/",
@@ -287,6 +341,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "touch-screen",
+    "off": false,
     "t": "TOUCH-SCREEN",
     "k": "arcade exhibition",
     "href": "https://xyhtamura.github.io/somewarez-multicart/",
@@ -297,6 +353,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "ombak-lock",
+    "off": false,
     "t": "Ombak Lock",
     "k": "game",
     "href": "https://xyhtamura.github.io/ombak-lock/",
@@ -307,6 +365,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "cornice",
+    "off": false,
     "t": "Cornice",
     "k": "game",
     "href": "https://xyhtamura.github.io/cornice/",
@@ -317,6 +377,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "catchment",
+    "off": false,
     "t": "Catchment",
     "k": "physics arcade game",
     "href": "https://xyhtamura.github.io/catchment/",
@@ -327,6 +389,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "orchard-estate",
+    "off": false,
     "t": "Orchard Estate",
     "k": "walkable world",
     "href": null,
@@ -337,6 +401,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "skybox-city",
+    "off": false,
     "t": "Skybox City",
     "k": "3D city study",
     "href": null,
@@ -347,6 +413,8 @@ export const GROUPS = [
     "poster": "card/wall/skybox-city-still.jpg?v=34274"
    },
    {
+    "id": "second-life",
+    "off": false,
     "t": "Second Life",
     "k": "virtual fashion and music",
     "href": "https://xyhtamura.github.io/sl/arbzn.html",
@@ -363,6 +431,8 @@ export const GROUPS = [
   "id": "art-fashion",
   "works": [
    {
+    "id": "tanim-kalye",
+    "off": false,
     "t": "Tanim-Kalye",
     "k": "biennial installation",
     "href": "https://xyhtamura.github.io/tanim-kalye/",
@@ -373,6 +443,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "insulae-incognitae",
+    "off": false,
     "t": "Insulae Incognitae",
     "k": "installation",
     "href": "https://xyhtamura.github.io/insulae-incognitae/",
@@ -383,6 +455,8 @@ export const GROUPS = [
     "poster": "card/wall/insulae-incognitae-still.jpg?v=27154"
    },
    {
+    "id": "titanopsis-calcarea-bizarre",
+    "off": false,
     "t": "Titanopsis calcarea bizarre",
     "k": "wearable suite",
     "href": null,
@@ -393,6 +467,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "portrait",
+    "off": false,
     "t": "Portrait",
     "k": "styling and makeup",
     "href": null,
@@ -403,6 +479,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "sculpture",
+    "off": false,
     "t": "Sculpture",
     "k": "object",
     "href": null,
@@ -413,6 +491,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "drawing",
+    "off": false,
     "t": "Drawing",
     "k": "colored pencil",
     "href": null,
@@ -429,6 +509,8 @@ export const GROUPS = [
   "id": "apps-tools",
   "works": [
    {
+    "id": "the-unbounded-organ",
+    "off": false,
     "t": "The Unbounded Organ",
     "k": "browser instrument",
     "href": "https://xyhtamura.github.io/unbounded-organ/",
@@ -439,6 +521,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "tabota",
+    "off": false,
     "t": "TaboTa",
     "k": "score editor for sound, video, text",
     "href": "https://xyhtamura.github.io/tabota/",
@@ -449,6 +533,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "cytophones",
+    "off": false,
     "t": "Cytophones",
     "k": "touch instruments",
     "href": "https://xyhtamura.github.io/cytophone/",
@@ -459,6 +545,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "gliese",
+    "off": false,
     "t": "Gliese",
     "k": "echo simulator",
     "href": "https://xyhtamura.github.io/gliese/",
@@ -469,6 +557,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "anexacta",
+    "off": false,
     "t": "Anexacta",
     "k": "equation synthesizers",
     "href": "https://xyhtamura.github.io/anexacta/aliquoto/",
@@ -479,6 +569,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "physa",
+    "off": false,
     "t": "Physa",
     "k": "circuit synthesizer",
     "href": "https://xyhtamura.github.io/physa/",
@@ -489,16 +581,20 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "confluence",
+    "off": false,
     "t": "Confluence",
     "k": "synthesizer",
     "href": null,
-    "file": "card/wall/confluence.jpg?v=92497",
+    "file": "card/wall/confluence.jpg?v=93099",
     "w": 960,
-    "h": 670,
+    "h": 607,
     "video": false,
     "poster": null
    },
    {
+    "id": "hindcasts",
+    "off": false,
     "t": "Hindcasts",
     "k": "audio and video effects",
     "href": "https://xyhtamura.github.io/hindcasts/",
@@ -509,6 +605,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "dhuenut",
+    "off": false,
     "t": "DHuenut",
     "k": "color tool",
     "href": "https://xyhtamura.github.io/dhuenut/",
@@ -519,6 +617,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "sgueltch",
+    "off": false,
     "t": "Sgueltch",
     "k": "image glitch tools",
     "href": "https://xyhtamura.github.io/sgueltch/",
@@ -529,6 +629,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "benzaiten",
+    "off": false,
     "t": "Benzaiten",
     "k": "video synthesizer",
     "href": "https://xyhtamura.github.io/benzaiten/",
@@ -539,6 +641,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "stanzuary",
+    "off": false,
     "t": "Stanzuary",
     "k": "3D text editor",
     "href": "https://xyhtamura.github.io/stanzuary/",
@@ -549,6 +653,8 @@ export const GROUPS = [
     "poster": "card/wall/stanzuary-still.jpg?v=26001"
    },
    {
+    "id": "gahuema",
+    "off": false,
     "t": "GaHueMa",
     "k": "color app",
     "href": "https://xyhtamura.github.io/gahuema/",
@@ -559,6 +665,8 @@ export const GROUPS = [
     "poster": "card/wall/gahuema-still.jpg?v=57032"
    },
    {
+    "id": "driftham",
+    "off": false,
     "t": "DriftHam",
     "k": "radio player",
     "href": "https://xyhtamura.github.io/driftham/",
@@ -569,6 +677,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "w2xdx",
+    "off": false,
     "t": "W2XDX",
     "k": "scanning artifacts",
     "href": "https://xyhtamura.github.io/w2xdx/",
@@ -579,6 +689,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "xyh-fonts",
+    "off": false,
     "t": "Xyh Fonts",
     "k": "typefaces",
     "href": "https://xyhtamura.github.io/fonts/",
@@ -595,6 +707,8 @@ export const GROUPS = [
   "id": "writing",
   "works": [
    {
+    "id": "plasticoid",
+    "off": false,
     "t": "Plasticoid",
     "k": "collage poems",
     "href": "https://xyhtamura.github.io/plasticoid/",
@@ -605,6 +719,8 @@ export const GROUPS = [
     "poster": "card/wall/plasticoid-still.jpg?v=54926"
    },
    {
+    "id": "love-letter-for-you-txt",
+    "off": false,
     "t": "LOVE-LETTER-FOR-YOU.TXT",
     "k": "electronic literature",
     "href": "https://xyhtamura.github.io/loveletterforyou/",
@@ -615,6 +731,8 @@ export const GROUPS = [
     "poster": "card/wall/love-letter-for-you-txt-still.jpg?v=98256"
    },
    {
+    "id": "table-of-metalloids",
+    "off": false,
     "t": "Table of Metalloids",
     "k": "electronic literature",
     "href": "https://xyhtamura.github.io/table-of-metalloids/",
@@ -625,6 +743,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "kubocities",
+    "off": false,
     "t": "KuboCities",
     "k": "web piece",
     "href": "https://xyhtamura.github.io/kubocities/",
@@ -635,6 +755,8 @@ export const GROUPS = [
     "poster": "card/wall/kubocities-still.jpg?v=52655"
    },
    {
+    "id": "shook",
+    "off": false,
     "t": "Shook",
     "k": "videopoetry",
     "href": "https://xyhtamura.github.io/shook/",
@@ -645,6 +767,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "a-landline-imagining-a-line-probe",
+    "off": false,
     "t": "a landline imagining a line probe",
     "k": "sound poem",
     "href": "https://xyhtamura.github.io/landline/",
@@ -655,6 +779,8 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "kikik",
+    "off": false,
     "t": "Kíkik",
     "k": "text poem from cicadas",
     "href": "https://xyhtamura.github.io/kikik/",
@@ -665,12 +791,26 @@ export const GROUPS = [
     "poster": null
    },
    {
+    "id": "cybernetic-inquiry",
+    "off": false,
     "t": "Cybernetic Inquiry",
     "k": "mock-academic paper",
     "href": "https://xyhtamura.github.io/cybernetic-inquiry/",
     "file": "card/wall/cybernetic-inquiry.jpg?v=78001",
     "w": 960,
     "h": 748,
+    "video": false,
+    "poster": null
+   },
+   {
+    "id": "artem-zine-3",
+    "off": true,
+    "t": "Artem Zine 3",
+    "k": "autotheory in a zine",
+    "href": null,
+    "file": "card/wall/artem-zine-3.jpg?v=131677",
+    "w": 960,
+    "h": 960,
     "video": false,
     "poster": null
    }
@@ -681,46 +821,44 @@ export const GROUPS = [
   "id": "research",
   "works": [
    {
-    "t": "Istorya sang Bȧlatyagon",
-    "k": "participatory research",
-    "href": "https://xyhtamura.github.io/istorya-sang-balatyagon/",
-    "file": "card/wall/istorya-sang-balatyagon.jpg?v=32888",
-    "w": 800,
-    "h": 450,
-    "video": false,
-    "poster": null
-   },
-   {
-    "t": "Affect Atlas",
-    "k": "participatory map",
-    "href": "https://xyhtamura.github.io/istorya-sang-balatyagon/",
-    "file": "card/wall/affect-atlas.jpg?v=94195",
-    "w": 960,
-    "h": 570,
-    "video": false,
-    "poster": null
-   },
-   {
-    "t": "Night Bus",
-    "k": "conference talk",
+    "id": "the-negative-of-a-word",
+    "off": false,
+    "t": "The Negative of a Word",
+    "k": "paper on Loab and embedding space",
     "href": null,
-    "file": "card/wall/night-bus.jpg?v=55199",
-    "w": 612,
-    "h": 806,
+    "file": "card/wall/the-negative-of-a-word.jpg?v=77414",
+    "w": 768,
+    "h": 960,
     "video": false,
     "poster": null
    },
    {
-    "t": "Feeling Together",
-    "k": "research seminar",
+    "id": "radial-poetics-of-planets-and-stars",
+    "off": false,
+    "t": "Radial Poetics of Planets and Stars",
+    "k": "talk, KOSMICA Forum 2026",
     "href": null,
-    "file": "card/wall/feeling-together.jpg?v=109079",
-    "w": 647,
-    "h": 813,
+    "file": "card/wall/radial-poetics-of-planets-and-stars.jpg?v=127737",
+    "w": 768,
+    "h": 960,
     "video": false,
     "poster": null
    },
    {
+    "id": "practice-sharing-iii",
+    "off": false,
+    "t": "Practice Sharing III",
+    "k": "Language-based Artistic Research Group",
+    "href": null,
+    "file": "card/wall/practice-sharing-iii.mp4?v=59142",
+    "w": 480,
+    "h": 640,
+    "video": true,
+    "poster": "card/wall/practice-sharing-iii-still.jpg?v=44478"
+   },
+   {
+    "id": "dungeon-synth",
+    "off": false,
     "t": "Dungeon Synth",
     "k": "conference talk",
     "href": "https://www.researchgate.net/publication/401526519_Dungeon_Synth_as_Transcultural_and_Transtemporal_Construction_Synthetic_Medievalisms",
@@ -731,21 +869,73 @@ export const GROUPS = [
     "poster": "card/wall/dungeon-synth-still.jpg?v=41982"
    },
    {
-    "t": "Element Projections",
-    "k": "science communication",
-    "href": "https://xyhtamura.github.io/element-projections/",
-    "file": "card/wall/element-projections.jpg?v=109495",
-    "w": 960,
-    "h": 720,
+    "id": "feeling-together",
+    "off": false,
+    "t": "Feeling Together",
+    "k": "research seminar",
+    "href": null,
+    "file": "card/wall/feeling-together.jpg?v=109079",
+    "w": 647,
+    "h": 813,
     "video": false,
     "poster": null
    },
    {
-    "t": "Composition Without Audition",
-    "k": "paper",
-    "href": "https://www.researchgate.net/publication/414228002_Composition_Without_Audition",
-    "file": "card/wall/composition-without-audition.jpg?v=165396",
-    "w": 816,
+    "id": "night-bus",
+    "off": false,
+    "t": "Night Bus",
+    "k": "conference talk",
+    "href": null,
+    "file": "card/wall/night-bus.jpg?v=55199",
+    "w": 612,
+    "h": 806,
+    "video": false,
+    "poster": null
+   },
+   {
+    "id": "istorya-sang-balatyagon",
+    "off": false,
+    "t": "Istorya sang Bȧlatyagon",
+    "k": "participatory research",
+    "href": "https://xyhtamura.github.io/istorya-sang-balatyagon/",
+    "file": "card/wall/istorya-sang-balatyagon.jpg?v=32888",
+    "w": 800,
+    "h": 450,
+    "video": false,
+    "poster": null
+   },
+   {
+    "id": "affect-atlas",
+    "off": false,
+    "t": "Affect Atlas",
+    "k": "participatory map",
+    "href": "https://xyhtamura.github.io/istorya-sang-balatyagon/",
+    "file": "card/wall/affect-atlas.jpg?v=94195",
+    "w": 960,
+    "h": 570,
+    "video": false,
+    "poster": null
+   },
+   {
+    "id": "commitments-of-physical-modeling",
+    "off": true,
+    "t": "Commitments of Physical Modeling",
+    "k": "talk, Timbre 2026",
+    "href": null,
+    "file": "card/wall/commitments-of-physical-modeling.jpg?v=115155",
+    "w": 768,
+    "h": 960,
+    "video": false,
+    "poster": null
+   },
+   {
+    "id": "llms-and-human-language-use",
+    "off": true,
+    "t": "LLMs and Human Language Use",
+    "k": "workshop, Weizenbaum Institute",
+    "href": null,
+    "file": "card/wall/llms-and-human-language-use.jpg?v=144381",
+    "w": 768,
     "h": 960,
     "video": false,
     "poster": null

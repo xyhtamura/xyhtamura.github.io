@@ -70,7 +70,7 @@ def make(work: dict, force: bool) -> dict:
     href = work.get("href")
     if href and not href.startswith("http"):
         href = PUBLIC + href
-    return {"t": work["t"], "k": work["k"], "href": href, "file": "card/wall/" + dest.name,
+    return {"id": slug(work["t"]), "off": work.get("off", False), "t": work["t"], "k": work["k"], "href": href, "file": "card/wall/" + dest.name,
             "w": width, "h": height, "video": video, "poster": poster}
 
 

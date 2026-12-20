@@ -1,5 +1,5 @@
 {
-  "note": "The wall card. Each work: t title, k kind, src picture or video (path from F:/xyh), at (video start as a fraction), href (public link, path on xyhtamura.github.io or full URL). After editing run: python scripts/make-wall.py",
+  "note": "The wall card. Each work: t title, k kind, src picture or video (path from F:/xyh), at (video start as a fraction), href (public link, path on xyhtamura.github.io or full URL), off (starts hidden in card-picker.html). After editing run: python scripts/make-wall.py",
   "groups": [
     { "name": "Music", "works": [
       { "t": "Know Me Do", "k": "music video", "src": "renderedwork/know-me-do/assembly/know-me-do_v5_social.mp4", "at": 0.3, "href": "https://open.spotify.com/track/6CpZBkguOp7756rLKl9a1m" },
@@ -26,7 +26,7 @@
       { "t": "In the Outer Hallway", "k": "animated video", "src": "renderedwork/in-the-outer-hallway/renders/export/in-the-outer-hallway-vertical-subtitled-1080x1920-30fps-social.mp4", "at": 0.15 },
       { "t": "XP Fountain", "k": "animated video", "src": "renderedwork/xp-fountain/xp-fountain-square.mp4", "at": 0.5 },
       { "t": "Harvests Happen", "k": "animation", "src": "xyhtamura.github.io/img/works/harvests-happen.jpg", "href": "harvests-happen/" },
-      { "t": "Open4", "k": "video art", "src": "xyhtamura.github.io/img/works/open4.jpg", "href": "open4/" },
+      { "t": "Open4", "k": "video art, screened at attaque[e]r le visible", "src": "xyhtamura.github.io/card/posters/videoaktion.mp4", "at": 0.0, "href": "open4/" },
       { "t": "Of Another Shore", "k": "interactive film-poem", "src": "xyhtamura.github.io/img/works/of-another-shore.jpg", "href": "of-another-shore/" }
     ] },
     { "name": "Games & Worlds", "works": [
@@ -75,16 +75,20 @@
       { "t": "Shook", "k": "videopoetry", "src": "xyhtamura.github.io/img/shook1.jpg", "href": "shook/" },
       { "t": "a landline imagining a line probe", "k": "sound poem", "src": "xyhtamura.github.io/img/works/landline.jpg", "href": "landline/" },
       { "t": "Kíkik", "k": "text poem from cicadas", "src": "mit/media/collage/tabota-kikik-poem.jpg", "href": "kikik/" },
-      { "t": "Cybernetic Inquiry", "k": "mock-academic paper", "src": "xyhtamura.github.io/img/cybernetic1.jpg", "href": "cybernetic-inquiry/" }
+      { "t": "Cybernetic Inquiry", "k": "mock-academic paper", "src": "xyhtamura.github.io/img/cybernetic1.jpg", "href": "cybernetic-inquiry/" },
+      { "t": "Artem Zine 3", "k": "autotheory in a zine", "src": "xyhtamura.github.io/card/posters/artem-zine.jpg", "off": true }
     ] },
     { "name": "Research", "works": [
+      { "t": "The Negative of a Word", "k": "paper on Loab and embedding space", "src": "xyhtamura.github.io/card/loab.png" },
+      { "t": "Radial Poetics of Planets and Stars", "k": "talk, KOSMICA Forum 2026", "src": "xyhtamura.github.io/card/posters/kosmica.jpg" },
+      { "t": "Practice Sharing III", "k": "Language-based Artistic Research Group", "src": "xyhtamura.github.io/card/posters/practice-sharing.mp4", "at": 0.0 },
+      { "t": "Dungeon Synth", "k": "conference talk", "src": "xyhtamura.github.io/card/ds.mp4", "href": "https://www.researchgate.net/publication/401526519_Dungeon_Synth_as_Transcultural_and_Transtemporal_Construction_Synthetic_Medievalisms" },
+      { "t": "Feeling Together", "k": "research seminar", "src": "xyhtamura.github.io/card/nanyang.jpeg" },
+      { "t": "Night Bus", "k": "conference talk", "src": "xyhtamura.github.io/card/upv.jpeg" },
       { "t": "Istorya sang Bȧlatyagon", "k": "participatory research", "src": "mit/media/collage/istorya-workshop.jpg", "href": "istorya-sang-balatyagon/" },
       { "t": "Affect Atlas", "k": "participatory map", "src": "mit/media/collage/istorya-map.jpg", "href": "istorya-sang-balatyagon/" },
-      { "t": "Night Bus", "k": "conference talk", "src": "xyhtamura.github.io/card/upv.jpeg" },
-      { "t": "Feeling Together", "k": "research seminar", "src": "xyhtamura.github.io/card/nanyang.jpeg" },
-      { "t": "Dungeon Synth", "k": "conference talk", "src": "xyhtamura.github.io/card/ds.mp4", "href": "https://www.researchgate.net/publication/401526519_Dungeon_Synth_as_Transcultural_and_Transtemporal_Construction_Synthetic_Medievalisms" },
-      { "t": "Element Projections", "k": "science communication", "src": "xyhtamura.github.io/img/works/element-projections.jpg", "href": "element-projections/" },
-      { "t": "Composition Without Audition", "k": "paper", "src": "xyhtamura.github.io/pfr/media/paper-composition-without-audition.jpg", "href": "https://www.researchgate.net/publication/414228002_Composition_Without_Audition" }
+      { "t": "Commitments of Physical Modeling", "k": "talk, Timbre 2026", "src": "xyhtamura.github.io/card/posters/timbre.jpg", "off": true },
+      { "t": "LLMs and Human Language Use", "k": "workshop, Weizenbaum Institute", "src": "xyhtamura.github.io/card/posters/llm-workshop.jpg", "off": true }
     ] }
   ]
 }

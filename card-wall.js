@@ -1,4 +1,14 @@
 import { GROUPS } from "./card-wall.data.js";
+import { arrange } from "./card-wall.arrange.js";
+
+// The picks come from card-picker.html. ?draft shows its unsaved draft.
+const draft = new URLSearchParams(location.search).has("draft");
+const picks = draft
+  ? JSON.parse(localStorage.getItem("card-wall-draft") || "{}")
+  : await fetch("card-wall.picks.json").then(r => (r.ok ? r.json() : {})).catch(() => ({}));
+const groups = GROUPS
+  .map(g => ({ ...g, works: arrange(g.works, picks).filter(w => w.on) }))
+  .filter(g => g.works.length);
 
 const bar = document.querySelector("#bar");
 const viewer = document.querySelector("#viewer");
@@ -38,7 +48,7 @@ function show(work) {
 }
 
 let count = 0;
-for (const group of GROUPS) {
+for (const group of groups) {
   const tiles = el("div", { className: "tiles" });
   for (const work of group.works) {
     const node = media(work, ++count <= 16);
@@ -53,7 +63,7 @@ for (const group of GROUPS) {
     el("h2", { textContent: group.name }), tiles));
 }
 
-const links = [...GROUPS, { id: "contact", name: "Contact" }]
+const links = [...groups, { id: "contact", name: "Contact" }]
   .map(({ id, name }) => el("a", { href: "#" + id, textContent: name }));
 bar.append(...links);
 
@@ -84,11 +94,11 @@ viewer.addEventListener("close", () => frame.replaceChildren());
 async function saveForOffline() {
   if (!("serviceWorker" in navigator) || !window.caches) return;
   await navigator.serviceWorker.register("card-next-sw.js", { scope: "./card" });
-  const urls = ["card.html", "card-wall.css", "card-wall.js", "card-wall.data.js",
+  const urls = [location.pathname, "card.html", "card-wall.arrange.js", "card-wall.picks.json", "card-wall.css", "card-wall.js", "card-wall.data.js",
     "xyh01.jpg", "xyhfavicon.png", "card/qr-site.png",
-    ...GROUPS.flatMap(g => g.works.flatMap(w => [w.file, w.poster].filter(Boolean)))];
+    ...groups.flatMap(g => g.works.flatMap(w => [w.file, w.poster].filter(Boolean)))];
   const cache = await caches.open("card-next");
   await Promise.all(urls.map(async url => { if (!(await cache.match(url))) await cache.add(url); }));
   document.documentElement.dataset.offline = "saved";
 }
-saveForOffline().catch(() => { document.documentElement.dataset.offline = "failed"; });
+if (!draft) saveForOffline().catch(() => { document.documentElement.dataset.offline = "failed"; });
