@@ -159,6 +159,15 @@ section{padding:clamp(2rem,5vw,4rem) var(--mx); scroll-margin-top:60px}
 .song video{width:100%; aspect-ratio:4/3; object-fit:cover; background:var(--ink); display:block; border-top:1px solid var(--line)}
 .song.feature video{aspect-ratio:16/6; object-fit:contain}
 .score-note{margin:0 0 1.6rem; color:var(--paper-dim); font-family:var(--font-mono); font-size:.76rem; letter-spacing:.06em}
+
+/* ---- scene fragments ---- */
+.act h3{font-family:var(--font-mono); font-weight:400; font-size:.76rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold-deep); margin:1.8rem 0 .8rem}
+.act:first-child h3{margin-top:0}
+.reel{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr)); gap:clamp(1rem,2.4vw,1.8rem); align-items:start}
+.reel figure{margin:0; border:1px solid var(--line); border-radius:12px 22px 14px 20px; overflow:hidden; background:hsl(256 46% 12% / .55)}
+.reel video{display:block; width:100%; height:auto; background:var(--ink)}
+.reel figcaption{display:flex; justify-content:space-between; gap:.8rem; padding:.6rem 1rem; border-top:1px solid var(--line); font-family:var(--font-disp); color:var(--paper)}
+.reel figcaption span{font-family:var(--font-mono); font-size:.76rem; color:var(--paper-dim); align-self:center}
 .watch{
   margin-top:clamp(1.4rem,3vw,2.2rem);
   display:flex; flex-wrap:wrap; align-items:center; gap:1rem clamp(1.2rem,3vw,2.4rem);
@@ -274,6 +283,7 @@ footer p{font-family:var(--font-mono); font-size:.74rem; letter-spacing:.1em; co
   <nav>
     <a href="#story">Story</a>
     <a href="#songs">The Score</a>
+    <a href="#scenes">Scenes</a>
     <a href="#cast">Cast</a>
     <a href="#company">Company</a>
     <a href="#gallery">Gallery</a>
@@ -339,9 +349,18 @@ footer p{font-family:var(--font-mono); font-size:.74rem; letter-spacing:.1em; co
 
 <svg class="brush" viewBox="0 0 1200 26" preserveAspectRatio="none"><path d="M4 15 C 200 8, 380 20, 600 12 S 980 6, 1196 16"/></svg>
 
+<!-- SCENES -->
+<section id="scenes">
+  <div class="sec-head"><span class="no">參 · III</span><h2>The Scenes</h2><span class="rule"></span></div>
+  <p class="score-note">Fragments of twelve scenes from the 1999 stage recording, in act and scene order</p>
+  <div id="acts"></div>
+</section>
+
+<svg class="brush" viewBox="0 0 1200 26" preserveAspectRatio="none"><path d="M4 16 C 190 20, 370 8, 590 15 S 970 22, 1196 12"/></svg>
+
 <!-- CAST -->
 <section id="cast">
-  <div class="sec-head"><span class="no">參 · III</span><h2>The Cast</h2><span class="rule"></span></div>
+  <div class="sec-head"><span class="no">肆 · IV</span><h2>The Cast</h2><span class="rule"></span></div>
   <div class="playbill" id="playbill"></div>
 
   <div class="ensemble">
@@ -360,7 +379,7 @@ footer p{font-family:var(--font-mono); font-size:.74rem; letter-spacing:.1em; co
 
 <!-- COMPANY -->
 <section id="company">
-  <div class="sec-head"><span class="no">肆 · IV</span><h2>The Company</h2><span class="rule"></span></div>
+  <div class="sec-head"><span class="no">伍 · V</span><h2>The Company</h2><span class="rule"></span></div>
   <div class="company">
     <div>
       <div class="credit head"><span class="r">Production Company</span><span class="n">Okasaki Theaterworks</span></div>
@@ -413,7 +432,7 @@ footer p{font-family:var(--font-mono); font-size:.74rem; letter-spacing:.1em; co
 
 <!-- GALLERY -->
 <section id="gallery">
-  <div class="sec-head"><span class="no">伍 · V</span><h2>From the Stage</h2><span class="rule"></span></div>
+  <div class="sec-head"><span class="no">陸 · VI</span><h2>From the Stage</h2><span class="rule"></span></div>
   <div class="wall" id="wall"></div>
 </section>
 
@@ -509,6 +528,29 @@ songs.forEach(([slug,title,feature],i)=>{
       <source src="media/video/${slug}.mp4" type="video/mp4">
     </video>`;
   score.appendChild(el);
+});
+
+/* ---------- render scene fragments ---------- */
+// [act, [width, height, running time] per scene, in order]
+const acts = [
+  ["Act I",   [[312,212,"2:04"],[312,212,"4:21"],[312,212,"1:19"],[312,212,"2:49"],[312,212,"2:40"]]],
+  ["Act II",  [[312,212,"0:55"],[312,212,"2:05"],[312,212,"2:37"],[320,240,"2:27"]]],
+  ["Act III", [[320,240,"0:52"],[320,240,"5:20"],[320,240,"7:02"]]],
+];
+const actsEl = document.getElementById('acts');
+acts.forEach(([name,scenes],a)=>{
+  const el = document.createElement('div');
+  el.className = 'act';
+  el.innerHTML = `<h3>${name}</h3><div class="reel">${scenes.map(([w,h,time],s)=>{
+    const file = `media/scenes/act${a+1}-scene${s+1}`;
+    return `<figure>
+      <video controls preload="none" width="${w}" height="${h}" poster="${file}.jpg" aria-label="${name}, scene ${s+1}">
+        <source src="${file}.mp4" type="video/mp4">
+      </video>
+      <figcaption>Scene ${s+1}<span>${time}</span></figcaption>
+    </figure>`;
+  }).join('')}</div>`;
+  actsEl.appendChild(el);
 });
 
 /* ---------- render cast ---------- */
