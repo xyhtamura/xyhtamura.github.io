@@ -179,3 +179,9 @@ local. No requested Latin production or publication step remains pending.
 - Art & Fashion: added a still of the Proposal for (An)other History poster (98B, 2025). Games: the TOUCH-SCREEN tile is now the exhibition poster, joined from its two halves, and is shown again. Each comes first in its section.
 - `card-picker.js` now drops a draft made against older saved picks, so it cannot undo a published change.
 - Checked with `scripts/check-wall.cjs` and `scripts/check-picker.cjs`.
+
+## 2026-12-20 — Claude Code — moving game tiles and a title card
+
+- Games: Drawing the Hours and Catchment are now loops of people playing, cropped from a reposted story and from Xyh's reel (`card/clips/`). Foam Green City is a recording of its automatic walk, made by `scripts/capture-fgc.cjs`. The three follow the exhibit poster, and the section has taller rows. A work can set `len` in `card-wall.json` for a loop longer than 4 seconds.
+- The name, photo, and line under it now fill the first screen, with the Music heading showing below.
+- Checked with `scripts/check-wall.cjs` at 390×844 and 800×1280, and by screenshot at 1280×720 as well. Not tried on the tablet itself.

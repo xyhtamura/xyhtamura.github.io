@@ -308,13 +308,13 @@ export const GROUPS = [
     "id": "drawing-the-hours",
     "off": false,
     "t": "Drawing the Hours",
-    "k": "tablet game",
+    "k": "tablet game, being played",
     "href": "https://xyhtamura.github.io/drawing-the-hours/",
-    "file": "card/wall/drawing-the-hours.jpg?v=47820",
-    "w": 960,
-    "h": 504,
-    "video": false,
-    "poster": null
+    "file": "card/wall/drawing-the-hours.mp4?v=179272",
+    "w": 536,
+    "h": 640,
+    "video": true,
+    "poster": "card/wall/drawing-the-hours-still.jpg?v=9298"
    },
    {
     "id": "foam-green-city",
@@ -322,11 +322,11 @@ export const GROUPS = [
     "t": "Foam Green City",
     "k": "3D walkthrough",
     "href": "https://xyhtamura.github.io/foam-green-city/",
-    "file": "card/wall/foam-green-city.jpg?v=25484",
-    "w": 960,
-    "h": 540,
-    "video": false,
-    "poster": null
+    "file": "card/wall/foam-green-city.mp4?v=233810",
+    "w": 640,
+    "h": 480,
+    "video": true,
+    "poster": "card/wall/foam-green-city-still.jpg?v=16534"
    },
    {
     "id": "five-ways-through",
@@ -380,13 +380,13 @@ export const GROUPS = [
     "id": "catchment",
     "off": false,
     "t": "Catchment",
-    "k": "physics arcade game",
+    "k": "physics arcade game, being played",
     "href": "https://xyhtamura.github.io/catchment/",
-    "file": "card/wall/catchment.jpg?v=32995",
-    "w": 960,
-    "h": 720,
-    "video": false,
-    "poster": null
+    "file": "card/wall/catchment.mp4?v=123368",
+    "w": 512,
+    "h": 640,
+    "video": true,
+    "poster": "card/wall/catchment-still.jpg?v=12391"
    },
    {
     "id": "orchard-estate",

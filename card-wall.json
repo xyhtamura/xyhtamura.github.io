@@ -1,5 +1,5 @@
 {
-  "note": "The wall card. Each work: t title, k kind, src picture or video (path from F:/xyh), at (video start as a fraction), href (public link, path on xyhtamura.github.io or full URL), off (starts hidden in card-picker.html). After editing run: python scripts/make-wall.py",
+  "note": "The wall card. Each work: t title, k kind, src picture or video (path from F:/xyh), at (video start as a fraction), len (loop seconds, 4 if absent), href (public link, path on xyhtamura.github.io or full URL), off (starts hidden in card-picker.html). After editing run: python scripts/make-wall.py",
   "groups": [
     { "name": "Music", "works": [
       { "t": "Know Me Do", "k": "music video", "src": "renderedwork/know-me-do/assembly/know-me-do_v5_social.mp4", "at": 0.3, "href": "https://open.spotify.com/track/6CpZBkguOp7756rLKl9a1m" },
@@ -30,13 +30,13 @@
       { "t": "Of Another Shore", "k": "interactive film-poem", "src": "xyhtamura.github.io/img/works/of-another-shore.jpg", "href": "of-another-shore/" }
     ] },
     { "name": "Games & Worlds", "works": [
-      { "t": "Drawing the Hours", "k": "tablet game", "src": "xyhtamura.github.io/img/works/drawing-the-hours-embed.jpg", "href": "drawing-the-hours/" },
-      { "t": "Foam Green City", "k": "3D walkthrough", "src": "xyhtamura.github.io/img/works/foam-green-city.png", "href": "foam-green-city/" },
+      { "t": "Drawing the Hours", "k": "tablet game, being played", "src": "xyhtamura.github.io/card/clips/drawing-the-hours-play.mp4", "at": 0.0, "len": 8, "href": "drawing-the-hours/" },
+      { "t": "Foam Green City", "k": "3D walkthrough", "src": "xyhtamura.github.io/card/clips/foam-green-city.mp4", "at": 0.0, "len": 8, "href": "foam-green-city/" },
       { "t": "Five Ways Through", "k": "interactive pieces", "src": "xyhtamura.github.io/img/works/five-ways-through.jpg", "href": "five-ways-through/" },
       { "t": "TOUCH-SCREEN", "k": "games exhibit, SomeWarez, Manila", "src": "xyhtamura.github.io/card/posters/touch-screen-exhibit.jpg", "href": "somewarez-multicart/" },
       { "t": "Ombak Lock", "k": "game", "src": "xyhtamura.github.io/img/ombak-lock2.png", "href": "ombak-lock/" },
       { "t": "Cornice", "k": "game", "src": "xyhtamura.github.io/img/works/cornice.jpg", "href": "cornice/" },
-      { "t": "Catchment", "k": "physics arcade game", "src": "xyhtamura.github.io/img/works/catchment.jpg", "href": "catchment/" },
+      { "t": "Catchment", "k": "physics arcade game, being played", "src": "xyhtamura.github.io/card/clips/catchment-play.mp4", "at": 0.0, "len": 8, "href": "catchment/" },
       { "t": "Orchard Estate", "k": "walkable world", "src": "orchard-estate/stills/default.png" },
       { "t": "Skybox City", "k": "3D city study", "src": "social-video/skybox-city-reel/skybox-city-reel-v5.mp4", "at": 0.2 },
       { "t": "Second Life", "k": "virtual fashion and music", "src": "xyhtamura.github.io/card/sl.webm", "href": "sl/arbzn.html" }

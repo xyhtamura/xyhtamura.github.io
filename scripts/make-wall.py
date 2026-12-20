@@ -1,6 +1,6 @@
 """Make the wall card's small pictures and loops from card-wall.json.
 
-Writes card/wall/<title>.jpg (960 px) or .mp4 (4 s, silent, 640 px) for every
+Writes card/wall/<title>.jpg (960 px) or .mp4 (silent loop, 640 px) for every
 work, plus card-wall.data.js. Existing files are kept unless the source is
 newer; --force remakes them all. --check-links requests every work's link.
 
@@ -45,8 +45,9 @@ def make(work: dict, force: bool) -> dict:
     if force or not dest.is_file() or dest.stat().st_mtime < src.stat().st_mtime:
         if video:
             length = float(probe(src, "format=duration")[0])
-            start = min(length * work.get("at", 0.3), max(0.0, length - 4))
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.2f}", "-t", "4", "-i", str(src),
+            take = work.get("len", 4)
+            start = min(length * work.get("at", 0.3), max(0.0, length - take))
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.2f}", "-t", str(take), "-i", str(src),
                             "-vf", "scale='if(gt(iw,ih),640,-2)':'if(gt(iw,ih),-2,640)',fps=20",
                             "-an", "-c:v", "libx264", "-crf", "30", "-pix_fmt", "yuv420p",
                             "-movflags", "+faststart", str(dest)], check=True)
