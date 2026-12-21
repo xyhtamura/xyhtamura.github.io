@@ -10,26 +10,52 @@
       { "t": "xyhnthesizer", "k": "performance on my own synth", "src": "social-video/xyhnthesizer/renders/xyhnthesizer-teaser.mp4", "at": 0.0, "href": "https://www.instagram.com/p/DXrk60ITOau/" },
       { "t": "Eosforos", "k": "live electronic set", "src": "mit/media/collage/eosforos-live.jpg" },
       { "t": "Manifest", "k": "live film score", "src": "xyhtamura.github.io/img/works/manifest.jpg", "href": "https://vimeo.com/1019003508" },
-      { "t": "The Magic Staff", "k": "musical theater", "src": "mit/media/collage/singing-finale.jpg", "href": "the-magic-staff/" },
       { "t": "Aftergreen", "k": "album, as Cyberpaean", "src": "xyhtamura.github.io/img/works/aftergreen.jpg", "href": "https://cyberpaean.bandcamp.com/album/aftergreen" },
       { "t": "Eosforos EP", "k": "release, as xyhtochrome", "src": "mit/media/collage/eosforos-cover.jpg", "href": "hadeanflare/" },
       { "t": "Pacing To", "k": "album, as masm+xyh", "src": "mit/media/collage/singing-pacing-to.jpg", "href": "https://masmxyh.bandcamp.com/album/pacing-to" },
-      { "t": "Desiderata", "k": "drone release", "src": "xyhtamura.github.io/img/desiderata.jpg", "href": "https://xyhtamura.bandcamp.com/album/desiderata" },
+      { "t": "Desiderata", "k": "drone release", "src": "xyhtamura.github.io/img/desiderata.jpg", "href": "https://xyhtamura.bandcamp.com/album/desiderata" }
+    ] },
+    { "name": "Scores", "heading": "Composition and Audio Engineering", "works": [
       { "t": "Handaan", "k": "film score", "src": "xyhtamura.github.io/card/handaan.jpg", "href": "https://vimeo.com/257075950/16254d49cb" },
       { "t": "Palibut-Libot", "k": "film score", "src": "xyhtamura.github.io/card/palibut.jpg", "href": "https://vimeo.com/245099254/f42219fc27" },
       { "t": "Memory of Jaro", "k": "documentary score and sound", "src": "xyhtamura.github.io/card/jaro.jpeg", "href": "https://youtu.be/ulzUkRW31S4" },
-      { "t": "Carte d'Or", "k": "advertisement music", "src": "xyhtamura.github.io/card/carte.jpeg" }
+      { "t": "Carte d'Or", "k": "advertisement music", "src": "xyhtamura.github.io/card/carte.jpeg" },
+      { "t": "Scoring session", "k": "film composition in progress", "src": "xyhtamura.github.io/card/compose.jpeg" },
+      { "t": "Memory of Jaro · Title Card", "k": "documentary score and sound", "src": "xyhtamura.github.io/card/memory.jpeg", "href": "https://youtu.be/ulzUkRW31S4" },
+      { "t": "Spoliarium", "k": "opera · production poster", "src": "xyhtamura.github.io/card/spo.jpeg" },
+      { "t": "Filipino Freethinkers Podcast", "k": "intro music · composer", "src": "xyhtamura.github.io/card/pod.jpeg", "href": "https://www.youtube.com/watch?v=39ADtODbVXI" }
     ] },
-    { "name": "Film & Video", "works": [
+    { "name": "Writing", "heading": "Writing and Electronic Literature", "works": [
+      { "t": "Plasticoid", "k": "collage poems", "src": "xyhtamura.github.io/card/plasticoid.mp4", "href": "plasticoid/" },
+      { "t": "LOVE-LETTER-FOR-YOU.TXT", "k": "electronic literature", "src": "xyhtamura.github.io/card/iloveyou.webm", "href": "loveletterforyou/" },
+      { "t": "Table of Metalloids", "k": "electronic literature", "src": "mit/media/collage/elit-metalloids.jpg", "href": "table-of-metalloids/" },
+      { "t": "KuboCities", "k": "web piece", "src": "xyhtamura.github.io/card/kubo.mp4", "href": "kubocities/" },
+      { "t": "Shook", "k": "videopoetry", "src": "xyhtamura.github.io/img/shook1.jpg", "href": "shook/" },
+      { "t": "a landline imagining a line probe", "k": "sound poem", "src": "xyhtamura.github.io/img/works/landline.jpg", "href": "landline/" },
+      { "t": "Kíkik", "k": "text poem from cicadas", "src": "mit/media/collage/tabota-kikik-poem.jpg", "href": "kikik/" },
+      { "t": "Cybernetic Inquiry", "k": "mock-academic paper", "src": "xyhtamura.github.io/img/cybernetic1.jpg", "href": "cybernetic-inquiry/" },
+      { "t": "Artem Zine 3", "k": "autotheory in a zine", "src": "xyhtamura.github.io/card/posters/artem-zine.jpg", "off": true }
+    ] },
+    { "name": "Art", "heading": "Art, Fashion, Graphics", "works": [
+      { "t": "Proposal for (An)other History", "k": "group exhibition, 98B, 2025", "src": "xyhtamura.github.io/card/posters/proposal-history.jpg" },
+      { "t": "Tanim-Kalye", "k": "biennial installation", "src": "mit/media/collage/tanim-window.jpg", "href": "tanim-kalye/" },
+      { "t": "Insulae Incognitae", "k": "installation", "src": "xyhtamura.github.io/card/insulae.mp4", "href": "insulae-incognitae/" },
+      { "t": "Titanopsis calcarea bizarre", "k": "wearable suite", "src": "xyhtamura.github.io/tcb.jpg" },
+      { "t": "Portrait", "k": "styling and makeup", "src": "xyhtamura.github.io/card/fash.jpeg" },
+      { "t": "Sculpture", "k": "object", "src": "xyhtamura.github.io/card/sculpt.jpeg" },
+      { "t": "Drawing", "k": "colored pencil", "src": "xyhtamura.github.io/card/buds.jpeg" }
+    ] },
+    { "name": "Video", "heading": "Animation, Film, Video Art", "works": [
       { "t": "The Impossibility of Form in the Mind", "k": "animated short", "src": "xyhtamura.github.io/card/impossibility-form.webm", "href": "https://youtu.be/BXfktUThxjs" },
       { "t": "Fashion Hour Omnipresence", "k": "videopoem", "src": "xyhtamura.github.io/card/fashion-hour.webm", "href": "https://www.instagram.com/p/DdhDkZMz4zr/" },
       { "t": "In the Outer Hallway", "k": "animated video", "src": "renderedwork/in-the-outer-hallway/renders/export/in-the-outer-hallway-vertical-subtitled-1080x1920-30fps-social.mp4", "at": 0.15 },
       { "t": "XP Fountain", "k": "animated video", "src": "renderedwork/xp-fountain/xp-fountain-square.mp4", "at": 0.5 },
       { "t": "Harvests Happen", "k": "animation", "src": "xyhtamura.github.io/img/works/harvests-happen.jpg", "href": "harvests-happen/" },
       { "t": "Open4", "k": "video art, screened at attaque[e]r le visible", "src": "xyhtamura.github.io/card/posters/videoaktion.mp4", "at": 0.0, "href": "open4/" },
+      { "t": "Manifest · Screening", "k": "live film score · Bea Mariano and Xyh Tamura", "src": "xyhtamura.github.io/card/posters/manifest-screening.jpg", "href": "https://vimeo.com/1019003508" },
       { "t": "Of Another Shore", "k": "interactive film-poem", "src": "xyhtamura.github.io/img/works/of-another-shore.jpg", "href": "of-another-shore/" }
     ] },
-    { "name": "Games & Worlds", "works": [
+    { "name": "Technology", "heading": "Technology, Software, and Games", "works": [
       { "t": "Drawing the Hours", "k": "tablet game, being played", "src": "xyhtamura.github.io/card/clips/drawing-the-hours-play.mp4", "at": 0.0, "len": 8, "href": "drawing-the-hours/" },
       { "t": "Foam Green City", "k": "3D walkthrough", "src": "xyhtamura.github.io/card/clips/foam-green-city.mp4", "at": 0.0, "len": 8, "href": "foam-green-city/" },
       { "t": "Five Ways Through", "k": "interactive pieces", "src": "xyhtamura.github.io/img/works/five-ways-through.jpg", "href": "five-ways-through/" },
@@ -39,21 +65,11 @@
       { "t": "Catchment", "k": "physics arcade game, being played", "src": "xyhtamura.github.io/card/clips/catchment-play.mp4", "at": 0.0, "len": 8, "href": "catchment/" },
       { "t": "Orchard Estate", "k": "walkable world", "src": "orchard-estate/stills/default.png" },
       { "t": "Skybox City", "k": "3D city study", "src": "social-video/skybox-city-reel/skybox-city-reel-v5.mp4", "at": 0.2 },
-      { "t": "Second Life", "k": "virtual fashion and music", "src": "xyhtamura.github.io/card/sl.webm", "href": "sl/arbzn.html" }
-    ] },
-    { "name": "Art & Fashion", "works": [
-      { "t": "Proposal for (An)other History", "k": "group exhibition, 98B, 2025", "src": "xyhtamura.github.io/card/posters/proposal-history.jpg" },
-      { "t": "Tanim-Kalye", "k": "biennial installation", "src": "mit/media/collage/tanim-window.jpg", "href": "tanim-kalye/" },
-      { "t": "Insulae Incognitae", "k": "installation", "src": "xyhtamura.github.io/card/insulae.mp4", "href": "insulae-incognitae/" },
-      { "t": "Titanopsis calcarea bizarre", "k": "wearable suite", "src": "xyhtamura.github.io/tcb.jpg" },
-      { "t": "Portrait", "k": "styling and makeup", "src": "xyhtamura.github.io/card/fash.jpeg" },
-      { "t": "Sculpture", "k": "object", "src": "xyhtamura.github.io/card/sculpt.jpeg" },
-      { "t": "Drawing", "k": "colored pencil", "src": "xyhtamura.github.io/card/buds.jpeg" }
-    ] },
-    { "name": "Apps & Tools", "works": [
+      { "t": "Second Life", "k": "virtual fashion and music", "src": "xyhtamura.github.io/card/sl.webm", "href": "sl/arbzn.html" },
       { "t": "The Unbounded Organ", "k": "browser instrument", "src": "xyhtamura.github.io/img/unboundedorgan1.png", "href": "unbounded-organ/" },
       { "t": "TaboTa", "k": "score editor for sound, video, text", "src": "mit/media/collage/tabota-roll.jpg", "href": "tabota/" },
-      { "t": "Cytophones", "k": "touch instruments", "src": "mit/media/collage/cytophones-halocline.jpg", "href": "cytophone/" },
+      { "t": "Cytophones", "k": "touch instruments", "src": "xyhtamura.github.io/card/clips/cytophone-tablet-1.mp4", "at": 0.20, "len": 3.2, "href": "cytophone/" },
+      { "t": "Handcam", "k": "gesture-controlled instrument", "src": "mitportfolio/media/clips/03-handcam-reel.mp4", "at": 0.234762, "len": 2.6 },
       { "t": "Gliese", "k": "echo simulator", "src": "mit/media/collage/gliese-rays.jpg", "href": "gliese/" },
       { "t": "Anexacta", "k": "equation synthesizers", "src": "mit/media/collage/anexacta-cella.jpg", "href": "anexacta/aliquoto/" },
       { "t": "Physa", "k": "circuit synthesizer", "src": "mit/media/collage/anexacta-physa.jpg", "href": "physa/" },
@@ -68,17 +84,6 @@
       { "t": "W2XDX", "k": "scanning artifacts", "src": "xyhtamura.github.io/img/works/w2xdx.jpg", "href": "w2xdx/" },
       { "t": "Xyh Fonts", "k": "typefaces", "src": "xyhtamura.github.io/img/works/xyh-fonts.jpg", "href": "fonts/" }
     ] },
-    { "name": "Writing", "works": [
-      { "t": "Plasticoid", "k": "collage poems", "src": "xyhtamura.github.io/card/plasticoid.mp4", "href": "plasticoid/" },
-      { "t": "LOVE-LETTER-FOR-YOU.TXT", "k": "electronic literature", "src": "xyhtamura.github.io/card/iloveyou.webm", "href": "loveletterforyou/" },
-      { "t": "Table of Metalloids", "k": "electronic literature", "src": "mit/media/collage/elit-metalloids.jpg", "href": "table-of-metalloids/" },
-      { "t": "KuboCities", "k": "web piece", "src": "xyhtamura.github.io/card/kubo.mp4", "href": "kubocities/" },
-      { "t": "Shook", "k": "videopoetry", "src": "xyhtamura.github.io/img/shook1.jpg", "href": "shook/" },
-      { "t": "a landline imagining a line probe", "k": "sound poem", "src": "xyhtamura.github.io/img/works/landline.jpg", "href": "landline/" },
-      { "t": "Kíkik", "k": "text poem from cicadas", "src": "mit/media/collage/tabota-kikik-poem.jpg", "href": "kikik/" },
-      { "t": "Cybernetic Inquiry", "k": "mock-academic paper", "src": "xyhtamura.github.io/img/cybernetic1.jpg", "href": "cybernetic-inquiry/" },
-      { "t": "Artem Zine 3", "k": "autotheory in a zine", "src": "xyhtamura.github.io/card/posters/artem-zine.jpg", "off": true }
-    ] },
     { "name": "Research", "works": [
       { "t": "The Negative of a Word", "k": "paper on Loab and embedding space", "src": "xyhtamura.github.io/card/loab.png" },
       { "t": "Radial Poetics of Planets and Stars", "k": "talk, KOSMICA Forum 2026", "src": "xyhtamura.github.io/card/posters/kosmica.jpg" },
@@ -90,6 +95,13 @@
       { "t": "Affect Atlas", "k": "participatory map", "src": "mit/media/collage/istorya-map.jpg", "href": "istorya-sang-balatyagon/" },
       { "t": "Commitments of Physical Modeling", "k": "talk, Timbre 2026", "src": "xyhtamura.github.io/card/posters/timbre.jpg", "off": true },
       { "t": "LLMs and Human Language Use", "k": "workshop, Weizenbaum Institute", "src": "xyhtamura.github.io/card/posters/llm-workshop.jpg", "off": true }
+    ] },
+    { "name": "Theater", "works": [
+      { "t": "The Magic Staff", "k": "musical theater", "src": "mit/media/collage/singing-finale.jpg", "href": "the-magic-staff/" },
+      { "t": "The Magic Staff · Anacuku Forest", "k": "musical theater · production photograph", "src": "xyhtamura.github.io/the-magic-staff/media/img/anacuku-forest.jpg", "href": "the-magic-staff/" },
+      { "t": "The Magic Staff · Kite Flying", "k": "musical theater · production photograph", "src": "xyhtamura.github.io/the-magic-staff/media/img/kite-flying.jpg", "href": "the-magic-staff/" },
+      { "t": "The Magic Staff · The Water Whirlpool", "k": "musical theater · production photograph", "src": "xyhtamura.github.io/the-magic-staff/media/img/whirlpool.jpg", "href": "the-magic-staff/" },
+      { "t": "Biopsy", "k": "experimental play · script", "src": "xyhtamura.github.io/card/posters/biopsy.png", "href": "Biopsy.pdf" }
     ] }
   ]
 }

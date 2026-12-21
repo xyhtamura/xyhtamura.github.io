@@ -1,13 +1,12 @@
 import { GROUPS } from "./card-wall.data.js";
-import { arrange } from "./card-wall.arrange.js";
+import { build } from "./card-wall.arrange.js";
 
-// The picks come from card-picker.html. ?draft shows its unsaved draft.
+// The picks come from editor.html. ?draft shows its unsaved draft.
 const draft = new URLSearchParams(location.search).has("draft");
-const picks = draft
-  ? JSON.parse(localStorage.getItem("card-wall-draft") || "{}")
-  : await fetch("card-wall.picks.json").then(r => (r.ok ? r.json() : {})).catch(() => ({}));
-const groups = GROUPS
-  .map(g => ({ ...g, works: arrange(g.works, picks).filter(w => w.on) }))
+const picks = (draft && JSON.parse(localStorage.getItem("card-wall-draft") || "null"))
+  || await fetch("card-wall.picks.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+const groups = build(GROUPS, picks)
+  .map(g => ({ ...g, works: g.works.filter(w => w.on) }))
   .filter(g => g.works.length);
 
 const bar = document.querySelector("#bar");
@@ -23,7 +22,7 @@ function el(tag, props = {}, ...children) {
 
 function media(work, eager) {
   if (!work.video) return el("img", { src: work.file, alt: "", loading: eager ? "eager" : "lazy", width: work.w, height: work.h });
-  const video = el("video", { src: work.file, poster: work.poster, muted: true, loop: true, playsInline: true, preload: "none" });
+  const video = el("video", { src: work.file, poster: work.poster || "", muted: true, loop: true, playsInline: true, preload: "none" });
   video.setAttribute("muted", "");
   return video;
 }
@@ -57,10 +56,17 @@ for (const group of groups) {
     tile.setAttribute("aria-label", `${work.t}, ${work.k}`);
     tile.style.setProperty("--r", (work.w / work.h).toFixed(3));
     tile.addEventListener("click", () => show(work));
-    tiles.append(tile);
+    tile.dataset.work = work.id;
+    const previous = tiles.lastElementChild;
+    if (work.id === "handcam" && previous?.dataset.work === "cytophones") {
+      const pair = el("div", { className: "instruments" }, previous, tile);
+      tiles.append(pair);
+    } else {
+      tiles.append(tile);
+    }
   }
   document.querySelector("#groups").append(el("section", { id: group.id, className: "group" },
-    el("h2", { textContent: group.name }), tiles));
+    el("h2", { textContent: group.heading }), tiles));
 }
 
 const links = [...groups, { id: "contact", name: "Contact" }]
@@ -93,12 +99,12 @@ viewer.addEventListener("close", () => frame.replaceChildren());
 // Offline copy: the service worker is shared with card-next.
 async function saveForOffline() {
   if (!("serviceWorker" in navigator) || !window.caches) return;
-  await navigator.serviceWorker.register("card-next-sw.js", { scope: "./card" });
-  const urls = [location.pathname, "card.html", "card-wall.arrange.js", "card-wall.picks.json", "card-wall.css", "card-wall.js", "card-wall.data.js",
-    "xyh01.jpg", "xyhfavicon.png", "card/qr-site.png",
+  await navigator.serviceWorker.register("../card-next-sw.js", { scope: "../card" });
+  const urls = [location.pathname, "./", "card-wall.arrange.js", "card-wall.picks.json", "card-wall.css", "card-wall.js", "card-wall.data.js",
+    "../xyh01.jpg", "../xyhfavicon.png", "qr-site.png",
     ...groups.flatMap(g => g.works.flatMap(w => [w.file, w.poster].filter(Boolean)))];
   const cache = await caches.open("card-next");
-  await Promise.all(urls.map(async url => { if (!(await cache.match(url))) await cache.add(url); }));
+  await Promise.all(urls.map(async url => { if (new URL(url, location.href).origin === location.origin && !(await cache.match(url))) await cache.add(url); }));
   document.documentElement.dataset.offline = "saved";
 }
 if (!draft) saveForOffline().catch(() => { document.documentElement.dataset.offline = "failed"; });

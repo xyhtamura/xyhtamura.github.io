@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card editor</title>
+<link rel="icon" href="../xyhfavicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&family=Averia+Sans+Libre:wght@400;700&display=swap" crossorigin>
+<link rel="stylesheet" href="card-picker.css">
+</head>
+<body>
+<header>
+  <h1>Card editor</h1>
+  <div class="actions">
+    <a href="./?draft" target="card-preview">Preview</a>
+    <button type="button" id="save">Save</button>
+    <button type="button" id="copy">Copy picks</button>
+    <button type="button" id="revert">Undo changes</button>
+  </div>
+  <p id="status" role="status">Tap a picture to show or hide it. The arrows change its place.</p>
+</header>
+<dialog id="add">
+  <form>
+    <h2>Add a work</h2>
+    <label>Title<input name="title" required></label>
+    <label>Credit or description<input name="credit"></label>
+    <label>Image or video URL<input name="media" required placeholder="wall/example.jpg or https://…"></label>
+    <label>Work link (optional)<input name="link" placeholder="https://…"></label>
+    <p role="alert"></p>
+    <div class="actions"><button type="submit">Add</button><button type="button" id="cancel">Cancel</button></div>
+  </form>
+</dialog>
+<main></main>
+<footer><a href="./">Current card</a> · <a href="previous.html">Before the split</a> · <a href="old.html">Original card</a></footer>
+<script type="module" src="card-picker.js"></script>
+</body>
+</html>

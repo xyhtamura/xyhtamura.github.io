@@ -63,7 +63,7 @@ def make(work: dict, force: bool) -> dict:
         if force or not still.is_file() or still.stat().st_mtime < dest.stat().st_mtime:
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1", "-i", str(dest),
                             "-frames:v", "1", "-q:v", "4", str(still)], check=True)
-        poster = "card/wall/" + still.name
+        poster = "wall/" + still.name
         width, height = (int(v) for v in probe(dest, "stream=width,height")[:2])
     else:
         with Image.open(dest) as image:
@@ -71,7 +71,7 @@ def make(work: dict, force: bool) -> dict:
     href = work.get("href")
     if href and not href.startswith("http"):
         href = PUBLIC + href
-    return {"id": slug(work["t"]), "off": work.get("off", False), "t": work["t"], "k": work["k"], "href": href, "file": "card/wall/" + dest.name,
+    return {"id": slug(work["t"]), "off": work.get("off", False), "t": work["t"], "k": work["k"], "href": href, "file": "wall/" + dest.name,
             "w": width, "h": height, "video": video, "poster": poster}
 
 
@@ -92,12 +92,12 @@ def main() -> int:
     parser.add_argument("--check-links", action="store_true")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    manifest = json.loads((SITE / "card-wall.json").read_text(encoding="utf-8"))
+    manifest = json.loads((SITE / "card" / "card-wall.json").read_text(encoding="utf-8"))
 
     missing = [w["src"] for g in manifest["groups"] for w in g["works"] if not (ROOT / w["src"]).is_file()]
     if missing:
         raise SystemExit("Missing sources:\n  " + "\n  ".join(missing))
-    groups = [{"name": g["name"], "id": slug(g["name"]), "works": [make(w, args.force) for w in g["works"]]}
+    groups = [{"name": g["name"], "heading": g.get("heading", g["name"]), "id": slug(g["name"]), "works": [make(w, args.force) for w in g["works"]]}
               for g in manifest["groups"]]
     works = [w for g in groups for w in g["works"]]
     names = [f for w in works for f in (w["file"], w["poster"]) if f]
@@ -105,17 +105,20 @@ def main() -> int:
     for work in works:
         for key in ("file", "poster"):
             if work[key]:
-                work[key] += f"?v={(SITE / work[key]).stat().st_size}"
-    (SITE / "card-wall.data.js").write_text(
+                work[key] += f"?v={(SITE / 'card' / work[key]).stat().st_size}"
+    (SITE / "card" / "card-wall.data.js").write_text(
         "// Written by scripts/make-wall.py from card-wall.json. Edit that file.\n"
         "export const GROUPS = " + json.dumps(groups, ensure_ascii=False, indent=1) + ";\n",
         encoding="utf-8", newline="\n")
 
     kept = {Path(f).name for f in names}
+    # Retain media linked by the archive or manually added in the editor.
+    protected = "".join((SITE / "card" / f).read_text(encoding="utf-8")
+                        for f in ("previous.data.js", "card-wall.picks.json"))
     for stale in OUT.iterdir():
-        if stale.name not in kept:
+        if stale.name not in kept and stale.name not in protected:
             stale.unlink()
-    size = sum((SITE / f).stat().st_size for f in names)
+    size = sum((SITE / "card" / f).stat().st_size for f in names)
     print(f"{len(works)} works, {size / 1e6:.1f} MB")
     if args.check_links:
         for work in works:

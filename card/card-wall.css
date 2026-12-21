@@ -93,7 +93,23 @@ main { padding: 0 clamp(10px, 2.5vw, 40px) 40px; }
 .actions a[hidden] { display: none; }
 
 /* phone: one or two pictures to a row, and the buttons stay on one line */
-@media (max-width: 600px) {
-  :root { --stretch: 2.4; --gap: 9px; }
+@media (max-width: 900px) {
+
   #bar { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
 }
+
+@media (max-width: 600px) { :root { --stretch: 2.4; --gap: 9px; } }
+
+.current-card .group + .group,
+.current-card .contact { margin-top: clamp(40px, 7vmin, 80px); }
+.current-card .group h2 { text-wrap: balance; }
+
+/* Two 9:16 clips share one slot while adjacent in the picker. */
+.instruments {
+  display: flex;
+  gap: var(--gap);
+  flex: 1.125 1 calc(1.125 * var(--row) + var(--gap));
+  min-width: 0;
+  max-width: min(100%, calc(1.125 * var(--row) * var(--stretch) + var(--gap)));
+}
+.instruments .tile { flex: 1 1 0; max-width: none; }
