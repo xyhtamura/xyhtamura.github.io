@@ -6,8 +6,8 @@ const viewer = document.querySelector("#viewer");
 const attract = document.querySelector("#attract");
 const IDLE_MS = 90_000;
 const isVideo = src => /\.(webm|mp4)$/.test(src);
-const song = name => `/mit/media/music/${name}.mp3`;
-const cover = name => `/mit/media/music/covers/${name}.jpg`;
+const song = name => `https://xyhtamura.github.io/mit/media/music/${name}.mp3`;
+const cover = name => `https://xyhtamura.github.io/mit/media/music/covers/${name}.jpg`;
 const title = name => name.replace(/-/g, " ");
 
 // Screens in order: opening, every work, contact.
@@ -159,7 +159,7 @@ function render() {
 
 function go(index) {
   current = (index + screens.length) % screens.length;
-  history.replaceState(null, "", "#" + current);
+  history.replaceState(null, "", location.pathname + "#" + current);
   render();
 }
 
@@ -195,7 +195,7 @@ new ResizeObserver(() => {
 }).observe(stage);
 
 // ---------- idle loop ----------
-const introFile = () => innerWidth >= innerHeight ? "/mit/intro-landscape.mp4" : "/mit/intro.mp4";
+const introFile = () => innerWidth >= innerHeight ? "https://xyhtamura.github.io/mit/intro-landscape.mp4" : "https://xyhtamura.github.io/mit/intro.mp4";
 let idleTimer;
 function wake() {
   clearTimeout(idleTimer);
@@ -224,8 +224,8 @@ async function saveForOffline() {
   if (!("serviceWorker" in navigator) || !window.caches) return;
   await navigator.serviceWorker.register("card-next-sw.js", { scope: "./card-next" });
   const urls = new Set([
-    "card-next.html", "card-next.css", "card-next.js", "card-next.data.js",
-    "xyh01.jpg", "xyhfavicon.png", "card/qr-site.png", "/mit/intro.mp4", "/mit/intro-landscape.mp4",
+    "card/archive/card-next.html", "card-next.css", "card-next.js", "card-next.data.js",
+    "xyh01.jpg", "xyhfavicon.png", "card/qr-site.png", "https://xyhtamura.github.io/mit/intro.mp4", "https://xyhtamura.github.io/mit/intro-landscape.mp4",
   ]);
   for (const s of screens) {
     s.media?.forEach(src => urls.add(src));

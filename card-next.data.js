@@ -1,7 +1,7 @@
 // What the card shows. One work is one screen: a title and a cluster of media.
 // To drop a work, delete its block. To reorder, move it. Images, .webm and .mp4
 // loops can be mixed. Paths starting /mit/ come from the MIT portfolio repo.
-const C = "/mit/media/collage/";
+const C = "https://xyhtamura.github.io/mit/media/collage/";
 const W = "img/works/";
 const N = "card/new/";
 const collage = (...names) => names.map(n => C + n + ".jpg");

@@ -1,11 +1,7 @@
 import { GROUPS } from "./previous.data.js";
-import { arrange } from "./card-wall.arrange.js";
+import { arrange } from "./previous.arrange.js";
 
-// The picks come from card-picker.html. ?draft shows its unsaved draft.
-const draft = new URLSearchParams(location.search).has("draft");
-const picks = draft
-  ? JSON.parse(localStorage.getItem("card-wall-draft") || "{}")
-  : await fetch("previous.picks.json").then(r => (r.ok ? r.json() : {})).catch(() => ({}));
+const picks = await fetch(new URL("./previous.picks.json", import.meta.url)).then(r => r.json());
 const groups = GROUPS
   .map(g => ({ ...g, works: arrange(g.works, picks).filter(w => w.on) }))
   .filter(g => g.works.length);
@@ -64,7 +60,7 @@ for (const group of groups) {
 }
 
 const links = [...groups, { id: "contact", name: "Contact" }]
-  .map(({ id, name }) => el("a", { href: "#" + id, textContent: name }));
+  .map(({ id, name }) => el("a", { href: location.pathname + "#" + id, textContent: name }));
 bar.append(...links);
 
 // Mark the section under the bar.

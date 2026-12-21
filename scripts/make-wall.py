@@ -114,7 +114,7 @@ def main() -> int:
     kept = {Path(f).name for f in names}
     # Retain media linked by the archive or manually added in the editor.
     protected = "".join((SITE / "card" / f).read_text(encoding="utf-8")
-                        for f in ("previous.data.js", "card-wall.picks.json"))
+                        for f in ("archive/previous.data.js", "card-wall.picks.json"))
     for stale in OUT.iterdir():
         if stale.name not in kept and stale.name not in protected:
             stale.unlink()
