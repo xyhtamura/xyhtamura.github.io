@@ -35,6 +35,66 @@ const slides = [
   },
 
   {
+    kind: "set",
+    main: {
+      id: "taper-17",
+      title: "Taper #17: Prime",
+      year: "2026",
+      tags: ["intermedia", "electronic literature", "computational poetry", "2 KB", "prime numbers"],
+      exhibitions: [
+        {
+          type: "Published in",
+          venue: "Bad Quarto",
+          event: "Taper #17: Prime",
+          year: "Fall 2026"
+        }
+      ],
+      blurb: "Three computational poems published in Taper #17: Prime, the journal of computational poetry published by Bad Quarto. Each poem is one self-contained HTML page whose code fits in 2,048 bytes, written to the issue's theme of prime numbers.",
+      links: [
+        { label: "Read Issue", url: "https://taperzine.org/17/" }
+      ]
+    },
+    children: [
+      {
+        kind: "panels",
+        label: "Published Pieces (Taper #17)",
+        panels: [
+          {
+            id: "bumebecome",
+            title: "bumebecome",
+            year: "2026",
+            tags: ["computational lipogram", "Filipino alphabet", "2 KB"],
+            blurb: "A computational lipogram building a lexicon from the letters at the prime-numbered positions of the 28-letter Filipino alphabet: B, C, E, G, K, M, O, Q, and U. Tagalog roots and English arrivals are conjugated with the infix -um-, which is also made of prime letters (buko, bumubuko; become, bumebecome). Because the prime-position letters depend on which official alphabet is counted, the poem follows from the history of Philippine language policy.",
+            links: [
+              { label: "Open Poem", url: "https://taperzine.org/17/bumebecome.html" }
+            ]
+          },
+          {
+            id: "drawing-the-day",
+            title: "Drawing the Day",
+            year: "2026",
+            tags: ["generative drawing", "International Date Line", "2 KB"],
+            blurb: "Generated paths attempting the International Date Line. Each path starts at the North Pole on 180° and makes seventeen southward decisions between random drift and a pull back to the antimeridian, threading four schematic Pacific island fields. Paths that reach the South Pole are drawn bold; paths that hit an island are drawn dotted.",
+            links: [
+              { label: "Open Poem", url: "https://taperzine.org/17/drawing_the_day.html" }
+            ]
+          },
+          {
+            id: "primer-for-a-song",
+            title: "Primer for a Song",
+            year: "2026",
+            tags: ["synthesized voice", "glossolalia", "Web Audio", "2 KB"],
+            blurb: "A synthesized voice that sings glossolalia using prime-numbered partials, formants at prime multiples of 55 Hz, and consonant noise bursts at prime multiples of 470 Hz, drawing a new seventeen-pitch scale at each listening. Verses of three, five, or seven lines, each of three, five, or seven syllables, are shown in IPA as they are sung.",
+            links: [
+              { label: "Open Poem", url: "https://taperzine.org/17/primer_for_a_song.html" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  {
     kind: "piece",
     piece: {
       id: "touch-screen",
